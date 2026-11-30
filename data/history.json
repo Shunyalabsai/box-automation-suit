@@ -157,5 +157,16 @@
   "fail": 0,
   "regression": 0,
   "fixed": 2
+ },
+ {
+  "published_at": "2026-11-30T10:38:53Z",
+  "environment": "production",
+  "environment_label": "Production",
+  "label": "Production · CyberCare demo flows (5)",
+  "server": "https://boxxv3.shunyalabs.ai",
+  "pass": 2,
+  "fail": 3,
+  "regression": 3,
+  "fixed": 0
  }
 ]
