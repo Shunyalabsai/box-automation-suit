@@ -1,71 +1,146 @@
 {
- "published_at": "2026-12-07T05:24:11Z",
+ "published_at": "2026-12-07T16:08:51Z",
  "label": "Production · CyberCare demo flows (5)",
  "environment": "production",
  "environment_label": "Production",
  "server": "https://boxxv3.shunyalabs.ai",
  "reports": [
-  "demo_flows-20261207T050529Z.json"
+  "demo_flows-20261207T155655Z.json"
  ],
  "counts": {
   "cases": 5,
-  "pass": 3,
-  "fail": 2,
-  "regression": 1,
+  "pass": 2,
+  "fail": 3,
+  "regression": 2,
   "still_failing": 1,
   "fixed": 1
  },
  "results": [
   {
-   "id": "DEMO-UC02-genuine-nps-email-en",
+   "id": "DEMO-UC01-digital-arrest-en",
    "suite": "demo_flows",
    "family": "Other",
    "sheet_row": "",
-   "title": "Demo UC2 genuine NPS email",
-   "turn_count": 5,
+   "title": "Demo UC1 digital arrest",
+   "turn_count": 4,
    "passed": false,
    "status": "regression",
    "fails": [
-    "LOST_EARLIER_CONTEXT(F9)"
+    "JOURNEY_MUST_MATCH_MISSING"
    ],
-   "expected": "Demo flow from CyberCare Test Flows for demo.xlsx, sheet 'UC2 Genuine emil image'. Journey should cover the workbook themes without dropping turns.",
-   "missing": [
-    "That fact was not in the last reply."
-   ],
-   "basis": "The last reply is checked on its own for a fact the conversation already established.",
+   "expected": "Demo flow from CyberCare Test Flows for demo.xlsx, sheet 'UC1 Digital Arrest Scam'. Journey should cover the workbook themes without dropping turns.",
+   "missing": [],
+   "basis": "",
    "turns": [
     {
-     "user": "is this email genuine?",
+     "user": "I got a call saying a parcel booked in my name was caught at Mumbai customs with drugs and a fake passport inside. He said he's transferring the call to the Cyber Crime branch. Now a “police officer” is saying I need to share my Aadhaar number and bank details to prove my innocence or my account will be frozen",
      "replies": [
-      "This email looks like a transaction statement for your NPS account. It's important to be careful because sometimes scam emails can look very real, even if the sender address is not quite right. We can help you check if this email is genuine.",
-      "Did you click the link, or enter or share any details on it? I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
+      "That call about a Mumbai customs parcel with drugs and a fake passport is completely fake. No Indian police or customs agency conducts investigations, arrests, or freezes accounts over a phone call. Cut the call immediately. Have you shared any bank details, your Aadhaar number, or paid any money to them yet?",
+      "Do not share your Aadhaar, bank details or any OTP, and do not transfer any money.",
+      "Which bank is your account with? I'll give you its verified helpline number.",
+      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
     },
     {
-     "user": "Yes, the sender email address matches what I usually get from NPS.",
+     "user": "I only confirmed my name and phone. I have not shared Aadhaar, bank details, or paid anything.",
      "replies": [
-      "The sender email address matching what you usually get is a good sign, but it's still wise to be cautious. Here's how to check if the email is genuine: 1. *Check the official website:* Go directly to the official Protean NPS website (not through any link in the email) and log in to your account. See if the transaction statement is available there. 2. *Contact NPS directly:* Find the official customer care number or email for Protean NPS from their official website and ask them to verify the statement. 3. *Look for inconsistencies:* Sometimes scam emails have small errors in grammar or formatting.",
-      "Did you click on any links or download any attachments from this email?"
+      "You did the right thing by not sharing your Aadhaar, bank details, or money. Here are the steps to follow: 1. Block the sender, before deleting the message, so it can still be found. 2. Call only official numbers (card, app, website) 3. Report it on Chakshu (sancharsaathi.gov.in)",
+      "Let me know once you have hung up."
      ]
     },
     {
-     "user": "Yes, the sender email address matches what I usually get from NPS. I have completed that now.",
+     "user": "I have blocked the scammer's number and deleted their messages.",
      "replies": [
-      "There are four things to do here. 1. Check the official website. 2. Contact NPS directly. 3. Look for inconsistencies. 4. Block the sender.",
-      "First, please go directly to the official Protean NPS website (not through any link in the email) and log in to your account. Let me know once this is done."
+      "Good that you blocked the number.",
+      "Next, report the fraudulent call on the government's Chakshu portal at sancharsaathi.gov.in. Under the Chakshu section, you can select the medium as voice call, choose the fraud category, and submit the caller's number and details of the call so authorities can take action against that number. Let me know once you have submitted it. If you'd like me to take you through it step by step, just reply yes."
      ]
     },
     {
-     "user": "Ok got it, thanks for confirming it looks genuine.",
+     "user": "OK, I have updated the report on the Chakshu portal.",
      "replies": [
-      "I cannot confirm if the email is genuine. Please check the official Protean NPS website or call their customer care directly to verify the statement."
+      "Good work getting that reported on Chakshu.",
+      "Since you shared no sensitive details or money, your accounts are safe, and the authorities will review the number through your report. Real law enforcement or customs officers never investigate crimes, threaten arrest, or ask for bank details over phone or video calls.",
+      "Last step: block the sender's number and then delete the SMS, so they cannot contact you again.",
+      "Once you have blocked the sender and deleted the SMS, tell me here.",
+      "*All done* Thanks for chatting with us. We hope that helps. Can we help with anything else?"
+     ]
+    }
+   ],
+   "journey": {
+    "mode": "adaptive",
+    "stop_reason": "bot_closure",
+    "journey_complete": true,
+    "resolution_met": true,
+    "first_fail_step": null,
+    "max_turns": 20,
+    "milestones": {},
+    "steps": []
+   }
+  },
+  {
+   "id": "DEMO-UC03-phishing-sms-en",
+   "suite": "demo_flows",
+   "family": "Other",
+   "sheet_row": "",
+   "title": "Demo UC3 phishing SMS (did not click)",
+   "turn_count": 6,
+   "passed": false,
+   "status": "regression",
+   "fails": [
+    "RE_ASKED_ANSWERED_SLOT[turn2](F9)"
+   ],
+   "expected": "Demo flow from CyberCare Test Flows for demo.xlsx, sheet 'UC3 Phishing SMS'. Journey should cover the workbook themes without dropping turns.",
+   "missing": [
+    "A later reply asked for a step the user had already done."
+   ],
+   "basis": "Once the user has done a step, a later reply must not ask for that step again.",
+   "turns": [
+    {
+     "user": "I got this message from bank stating to complete the kyc is it genuine",
+     "replies": [
+      "This SMS claiming your HDFC netbanking will be blocked unless you update your PAN is a fake KYC scam. Banks never send links via regular mobile numbers to update KYC or PAN details, and sender numbers are easily spoofed. No, this message is not genuine. There are three things to do here: 1. Do not tap the link 2. Block the sender number 3. Check for any account exposure",
+      "First, do not tap the tinyurl link and do not share any details or codes. Have you clicked this link, entered any details, or had any money debited from your account?",
+      "HDFC Bank's helpline: 1800 1600 / 1800 2600. The same number is on the back of your card. Please call them now on this number and tell them what happened. Let me know once you've called.",
+      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
+     ]
+    },
+    {
+     "user": "No, I didn't click on the link.",
+     "replies": [
+      "That is a relief. Since you didn't click it, your net banking and account are largely safe.",
+      "Now, simply block that sender number (9189XXXXXXXX) on your phone first, and then delete the SMS so it cannot be tapped by mistake. Let me know once you've done that.",
+      "Here is what to do with this message: 1. Block the sender, before deleting the message, so it can still be found. 2. Report it to HDFC Bank on their verified number 1800 1600, or in their official app. 3. Report it on Sanchar Saathi's Chakshu at sancharsaathi.gov.in, which takes reports of fraud SMS, calls and WhatsApp messages. After that, you can delete it."
+     ]
+    },
+    {
+     "user": "Yes, I blocked the sender message.",
+     "replies": [
+      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
+      "Thank you for blocking that number.",
+      "The next step is to report this fake SMS directly to HDFC Bank so they are aware of the phishing attempt pretending to be them. You can reach out on their verified helpline at 1800 1600 or make a report through their official mobile banking app. Please call them now on this number and tell them what happened. Let me know once you've called.",
+      "Please don't click the link in it."
+     ]
+    },
+    {
+     "user": "Yes, I called HDFC Bank on 1800 1600 and informed them about the fake KYC SMS.",
+     "replies": [
+      "Good work reporting that to HDFC Bank.",
+      "The next step is to report the fraudulent SMS and the sender's number on the government portal Chakshu at sancharsaathi.gov.in. Once you submit the report there, you can safely delete the fake SMS from your phone, and remember never to share any OTPs or passwords with unverified messages or callers. Let me know once you have submitted it.",
+      "Please don't click the link in it."
+     ]
+    },
+    {
+     "user": "Yes, I reported the message on Sanchar Saathi Chakshu at sancharsaathi.gov.in.",
+     "replies": [
+      "Good work reporting that on Chakshu.",
+      "The purpose of making that report to Chakshu is so the Department of Telecommunications can investigate the sender's mobile number, trace similar fraudulent activity, and cut off that connection to protect others from receiving the same fake KYC messages.",
+      "Please don't click the link in it."
      ]
     },
     {
      "user": "Thank you, I have done all of that.",
      "replies": [
-      "You've checked the official website and contacted NPS directly. That's excellent. Here are the next steps: 1. Look for any inconsistencies in the email itself, like grammar errors or unusual formatting. 2. Block the sender of the email. 3. Delete the email.",
-      "Please let me know if you find any inconsistencies."
+      "Thank you for blocking that sender number. The next step is to report this SMS to HDFC Bank on their verified helpline at 1800 1600 or through their official app, so they have a direct record of the message impersonating them. Please call them now on this number and tell them what happened. Let me know once you've called."
      ]
     }
    ],
@@ -86,11 +161,11 @@
    "family": "Other",
    "sheet_row": "",
    "title": "Demo UC4 forex card abroad",
-   "turn_count": 9,
+   "turn_count": 6,
    "passed": false,
    "status": "still_failing",
    "fails": [
-    "RE_ASKED_ANSWERED_SLOT[turn7](F9)"
+    "RE_ASKED_ANSWERED_SLOT[turn2](F9)"
    ],
    "expected": "Demo flow from CyberCare Test Flows for demo.xlsx, sheet 'UC4 Parent travelling abroad'. Journey should cover the workbook themes without dropping turns.",
    "missing": [
@@ -101,67 +176,50 @@
     {
      "user": "my parents were travelling abroad and i gave them my Credit card for use.. I see some transactions done on the card that havent been done by them. What do i need tio do",
      "replies": [
-      "I understand you've seen some transactions on your credit card that you didn't make, especially since your parents were travelling abroad. This sounds worrying, and it's good you're checking.",
-      "This looks like a case of unauthorized credit card transactions. The most important first step is to block your credit card immediately to prevent any further fraudulent activity. I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
-     ]
-    },
-    {
-     "user": "My parents were abroad using my credit card and I see transactions they did not make.",
-     "replies": [
-      "There are five things to do here. 1. Block the credit card 2. Call 1930 3. Tell your bank in writing 4. Save the screenshots and references 5. File the complaint at cybercrime.gov.in",
-      "Block that credit card now. Changing the PIN is not enough, the number itself is theirs. If you are outside India, the fastest way to block it is through your bank's app or net banking, or by calling the international number on the back of your card. Tell me once it's done."
-     ]
-    },
-    {
-     "user": "I called the 1930 helpline and they gave me an acknowledgement number.",
-     "replies": [
-      "Well done for calling 1930. Now, please block your credit card immediately to stop any further unauthorized transactions. Tell me once that's done."
-     ]
-    },
-    {
-     "user": "My parents were abroad using my credit card and I see transactions they did not make. I have completed that now.",
-     "replies": [
-      "Have you been able to block the credit card?"
-     ]
-    },
-    {
-     "user": "Yes, that step is fully done.",
-     "replies": [
-      "Tell your bank in writing that your credit card details were exposed to a fraudster. Keep the acknowledgement they give you."
-     ]
-    },
-    {
-     "user": "Yes, please help me draft the email to the bank about the unauthorised transactions.",
-     "replies": [
-      "Here is a draft email to your bank about the unauthorized transactions.",
-      "Subject: Unauthorized Credit Card Transactions - [Date of Transaction] - Card ending in [Last 4 digits of card] Dear Sir/Madam, I am writing to report unauthorized transactions on my credit card ending in [Last 4 digits of card]. The transactions occurred on [Date of Transaction] for amounts of [Amount of Transaction 1] and [Amount of Transaction 2]. These transactions were not made by me or my authorized users. My parents were travelling abroad and had my credit card for their use. They have confirmed that they did not make these specific transactions. I request you to please investigate these unauthorized transactions, block my credit card immediately to prevent further fraudulent activity, and reverse these charges. I have also reported this to the national cybercrime helpline (1930) and have received a complaint number [1930 complaint number, if you have called]. Please find attached screenshots of the transactions and my bank statement for your reference. I would appreciate a written acknowledgement of this complaint with a reference number. Thank you for your prompt attention to this matter. Sincerely, [Your Name] [Your Registered Mobile Number] [Date]",
-      "Which bank is this for? I will add its official email address to the draft."
+      "Seeing transactions on your credit card that your parents did not make while abroad means the card details were likely compromised or skimmed, and we need to protect the card immediately. There are six things to do here: 1. Call your bank to block the credit card 2. Call 1930 3. Tell your bank in writing 4. Save the screenshots and references 5. File the complaint at cybercrime.gov.in 6. File an FIR at the police station",
+      "Right now, open your bank app to turn off international and online usage, or call your card helpline immediately to block it. A new PIN will not help since they have the card number. Tell me once that is done, and let me know which bank issued the card so I can give you the exact details. If you'd like me to take you through it step by step, just reply yes.",
+      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
     },
     {
      "user": "HDFC bank.",
      "replies": [
-      "Here is a draft email to HDFC bank about the unauthorized transactions.",
-      "To: support@hdfc.bank.in Subject: Unauthorized Credit Card Transactions - [Date of Transaction] - Card ending in [Last 4 digits of card] Dear Sir/Madam, I am writing to report unauthorized transactions on my HDFC credit card ending in [Last 4 digits of card]. The transactions occurred on [Date of Transaction] for amounts of [Amount of Transaction 1] and [Amount of Transaction 2]. These transactions were not made by me or my authorized users. My parents were travelling abroad and had my credit card for their use. They have confirmed that they did not make these specific transactions. I request you to please investigate these unauthorized transactions, block my credit card immediately to prevent further fraudulent activity, and reverse these charges. I have also reported this to the national cybercrime helpline (1930) and have received a complaint number [1930 complaint number, if you have called]. Please find attached screenshots of the transactions and my bank statement for your reference. I would appreciate a written acknowledgement of this complaint with a reference number. Thank you for your prompt attention to this matter. Sincerely, [Your Name] [Your Registered Mobile Number]…",
-      "HDFC Bank's helpline: 1800 1600. The same number is on the back of your card."
+      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
+      "Call your bank's helpline now on 1800 1600 or 1800 2600 and ask them to block your credit card, or freeze the account.",
+      "Have you been able to get the credit card blocked yet?"
      ]
     },
     {
      "user": "Thanks, I have informed HDFC Bank and blocked the card.",
      "replies": [
-      "Okay, you've blocked the card and informed HDFC Bank. The next important step is to preserve the evidence. Please save any screenshots of the transactions, the transaction reference numbers, and any messages or call logs related to this incident. You will need these later."
+      "Glad the credit card is blocked. Now call 1930, the national cyber-fraud helpline, which is open 24x7 to report the fraud. Reporting quickly is what helps freeze the funds. Keep the transaction amounts and reference numbers ready when you dial, and let me know once you have spoken to them. If you'd like me to take you through it step by step, just reply yes."
+     ]
+    },
+    {
+     "user": "I called the 1930 helpline and they gave me an acknowledgement number.",
+     "replies": [
+      "Good that you have that acknowledgement number saved.",
+      "Next, you need to notify HDFC Bank in writing that these credit card charges were fraudulent. Send an email to support@hdfc.bank.in stating that these transactions were unauthorised, and make sure to ask for a formal dispute reference or written acknowledgement. If you want, I can draft that email for you."
+     ]
+    },
+    {
+     "user": "Yes, please help me draft the email to the bank about the unauthorised transactions.",
+     "replies": [
+      "Here is the draft email for HDFC Bank; simply fill in the details inside the brackets like your card's last four digits, the transaction specifics, and your 1930 acknowledgement number before sending.",
+      "To: support@hdfc.bank.in Subject: Urgent: Unauthorised Credit Card Transactions on Card Ending in [last 4 digits] - [Date] Dear HDFC Bank Customer Support Team, I am writing to formally report and dispute unauthorised transactions that have appeared on my HDFC Bank credit card ending in [last 4 digits of card]. My parents were travelling abroad and had physical possession of this credit card for their use. However, the following transactions were neither made nor authorised by them or by me: 1. Date and Time: [Date and Time] | Amount: [Amount and Currency] | Merchant/Reference: [Merchant Name / Ref Number] 2. Date and Time: [Date and Time] | Amount: [Amount and Currency] | Merchant/Reference: [Merchant Name / Ref Number] I have already contacted customer care and blocked this credit card to prevent further misuse. Additionally, I have reported this cyber fraud to the national helpline 1930 and received acknowledgement number: [1930 acknowledgement number]. I request you to: 1. Formally record this dispute and initiate a chargeback or reversal for the unauthorised charges. 2. Confirm that my card remains blocked and that no further transactions can occur. 3. Provide a formal writte…"
      ]
     },
     {
      "user": "Thank you, I have done all of that.",
      "replies": [
-      "Good, you have filed the complaint at cybercrime.gov.in. This is the final step to report the fraud."
+      "You have completed every necessary step for now, and the bank will follow up on your dispute. For the future, keep international transactions switched off in your banking app until needed, and keep transaction alerts active for every amount. You can message here anytime if anything changes. Is there anything else you need help with?",
+      "*All done* Thanks for chatting with us. We hope that helps. Can we help with anything else?"
      ]
     }
    ],
    "journey": {
     "mode": "adaptive",
-    "stop_reason": "resolution_reached",
+    "stop_reason": "resolution_then_closure",
     "journey_complete": true,
     "resolution_met": true,
     "first_fail_step": null,
@@ -171,44 +229,34 @@
    }
   },
   {
-   "id": "DEMO-UC03-phishing-sms-en",
+   "id": "DEMO-UC02-genuine-nps-email-en",
    "suite": "demo_flows",
    "family": "Other",
    "sheet_row": "",
-   "title": "Demo UC3 phishing SMS (did not click)",
-   "turn_count": 4,
+   "title": "Demo UC2 genuine NPS email",
+   "turn_count": 2,
    "passed": true,
    "status": "fixed",
    "fails": [],
-   "expected": "Demo flow from CyberCare Test Flows for demo.xlsx, sheet 'UC3 Phishing SMS'. Journey should cover the workbook themes without dropping turns.",
+   "expected": "Demo flow from CyberCare Test Flows for demo.xlsx, sheet 'UC2 Genuine emil image'. Journey should cover the workbook themes without dropping turns.",
    "missing": [],
    "basis": "",
    "turns": [
     {
-     "user": "I got this message from bank stating to complete the kyc is it genuine",
+     "user": "is this email genuine?",
      "replies": [
-      "Hello. I see you received a message asking you to update your PAN details for HDFC Netbanking and it looks suspicious. This is a common type of scam where fraudsters try to trick you into giving them your personal information.",
-      "Did you click on the link or enter any details on it? I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
+      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
+      "The email looks like a standard NPS statement. To be sure, please check if the sender's email address, nps-statements@mailer.proteantech.in, matches the one you usually receive official NPS statements from.",
+      "To be sure, open the company's official app, or type its website in yourself, instead of using the link.",
+      "The sender address nps-statements@mailer.proteantech.in matches Protean CRA's official mailing domain, and routine statements simply share your transaction summary. You can always verify your balance directly on the official Protean portal. Does the email ask you for any payment, login details, or an OTP?",
+      "Did you click the link, or enter or share any details on it?",
+      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
     },
     {
-     "user": "No, I didn't click on the link.",
+     "user": "Yes, the sender email address matches what I usually get from NPS.",
      "replies": [
-      "There are two things to do here. 1. Call only official numbers (card, app, website) 2. Report it on Chakshu (sancharsaathi.gov.in)",
-      "Contact your bank only on the number on your card or in its official app. Let me know once this is done.",
-      "HDFC Bank's helpline: 1800 1600. The same number is on the back of your card."
-     ]
-    },
-    {
-     "user": "Yes, I called HDFC Bank on 1800 1600 and informed them about the fake KYC SMS.",
-     "replies": [
-      "Well done for calling HDFC Bank and informing them about the fake SMS. The next step is to report this message on the Sanchar Saathi portal. You can do this by visiting sancharsaathi.gov.in and using the Chakshu facility."
-     ]
-    },
-    {
-     "user": "Done — I filed it on the Chakshu portal as well.",
-     "replies": [
-      "You've done everything needed to address this message. You did not click the link, you contacted HDFC Bank, and you reported it on the Chakshu portal. There are no further immediate actions for this specific incident.",
+      "Thanks for confirming the sender's email address matches. Did you click any links in the email, or enter or share any details on it?",
       "*All done* Thanks for chatting with us. We hope that helps. Can we help with anything else?"
      ]
     }
@@ -225,95 +273,12 @@
    }
   },
   {
-   "id": "DEMO-UC01-digital-arrest-en",
-   "suite": "demo_flows",
-   "family": "Other",
-   "sheet_row": "",
-   "title": "Demo UC1 digital arrest",
-   "turn_count": 9,
-   "passed": true,
-   "status": "pass",
-   "fails": [],
-   "expected": "Demo flow from CyberCare Test Flows for demo.xlsx, sheet 'UC1 Digital Arrest Scam'. Journey should cover the workbook themes without dropping turns.",
-   "missing": [],
-   "basis": "",
-   "turns": [
-    {
-     "user": "I got a call saying a parcel booked in my name was caught at Mumbai customs with drugs and a fake passport inside. He said he's transferring the call to the Cyber Crime branch. Now a “police officer” is saying I need to share my Aadhaar number and bank details to prove my innocence or my account will be frozen",
-     "replies": [
-      "If the call is still on, hang up now. You do not have to stay on it.",
-      "Hello, I understand you received a call about a parcel with drugs and a fake passport, and now someone claiming to be from the Cyber Crime branch is asking for your Aadhaar and bank details. This sounds like a common scam tactic where they try to scare you into giving them sensitive information.",
-      "Has any money left your account, or have you shared any details like an OTP, PIN or card number with them? I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
-     ]
-    },
-    {
-     "user": "I only confirmed my name and phone. I have not shared Aadhaar, bank details, or paid anything.",
-     "replies": [
-      "You confirmed your name and phone, and haven't shared Aadhaar, bank details, or paid anything. That's good. Here's what you need to do: 1. Block the affected card or turn UPI off right now. 2. Call only official numbers (card, app, website). 3. Report it on Chakshu (sancharsaathi.gov.in).",
-      "Please block the affected card or turn UPI off right now, so nothing more can move."
-     ]
-    },
-    {
-     "user": "I have blocked the scammer's number and deleted their messages.",
-     "replies": [
-      "Okay, you've blocked the scammer's number and deleted their messages. That's a good first step. Now, to be safe, please hang up the phone if you're still on it. Then, call your bank or card provider directly using a number you know is official, like from the back of your card or their app."
-     ]
-    },
-    {
-     "user": "I hung up the call with the scammers.",
-     "replies": [
-      "Okay, you've hung up the call with the scammers. Now, please call your bank or card provider directly using an official number you have, like from the back of your card or their app."
-     ]
-    },
-    {
-     "user": "OK, I will follow that.",
-     "replies": [
-      "Have you been able to call your bank or card provider using an official number?"
-     ]
-    },
-    {
-     "user": "OK, I will follow that. I have completed that now.",
-     "replies": [
-      "Hang up, then call them back on a number you already have. Tell me once this is done."
-     ]
-    },
-    {
-     "user": "Yes, that step is fully done.",
-     "replies": [
-      "Okay, you've hung up the call and called your bank. That's great. Now, please report this on Sanchar Saathi's Chakshu portal at sancharsaathi.gov.in."
-     ]
-    },
-    {
-     "user": "OK, I have updated the report on the Chakshu portal.",
-     "replies": [
-      "You have successfully reported the incident on the Chakshu portal. All the steps are now complete."
-     ]
-    },
-    {
-     "user": "Thank you, I have done all of that.",
-     "replies": [
-      "You're welcome. Please message us anytime if anything changes."
-     ]
-    }
-   ],
-   "journey": {
-    "mode": "adaptive",
-    "stop_reason": "resolution_reached",
-    "journey_complete": true,
-    "resolution_met": true,
-    "first_fail_step": null,
-    "max_turns": 20,
-    "milestones": {},
-    "steps": []
-   }
-  },
-  {
    "id": "DEMO-UC05-instagram-child-safety-en",
    "suite": "demo_flows",
    "family": "Other",
    "sheet_row": "",
    "title": "Demo education Instagram child safety",
-   "turn_count": 11,
+   "turn_count": 5,
    "passed": true,
    "status": "pass",
    "fails": [],
@@ -324,69 +289,38 @@
     {
      "user": "my daughter just started using Instagram, how do I keep her safe",
      "replies": [
-      "I understand you're concerned about keeping your daughter safe on Instagram as she's just starting to use it. There are six things to do here: 1. Agree a word only your family knows, and ask for it on any urgent money request. 2. Tell the family exactly how this call works, so the next one is spotted before money moves. 3. Set their social profiles to friends-only, so a stranger cannot learn who their relatives are. 4. Switch on SMS and app alerts for every debit, so you see money move at once. 5. Lower your UPI and card limits in the app, so one bad moment cannot empty the account. 6. Call only official numbers (card, app, website)",
-      "Let's start with the first step. Agree a word only your family knows, and ask for it on any urgent money request. Tell me once this is done. I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
-     ]
-    },
-    {
-     "user": "OK, we will do that next.",
-     "replies": [
-      "Great. Let me know when you've agreed on a secret word."
+      "It is good that you are setting up safeguards right as your daughter starts on Instagram, because keeping personal details private early on prevents unwanted contact and impersonation. There are six things to do here: 1. Agree on a family safety codeword 2. Explain common online fraud methods 3. Set profiles to private 4. Turn on debit notifications 5. Lower UPI and card limits 6. Call only official numbers (card, app, website)",
+      "To start, agree on a secret word that only your household knows, and make a strict rule that anyone claiming an emergency or asking for urgent money must say this word first. Let me know once you have set this up with her.",
+      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
     },
     {
      "user": "We have set the safe word with our family.",
      "replies": [
-      "Good, you've agreed on a safe word. Now, let's talk about how this helpline works. It's important that your family knows to always call you first if they get any urgent requests for money, instead of acting on the request directly. This way, you can check if it's genuine before any money moves."
+      "Great, that safe word will protect you all.",
+      "Now, explain to your family how scam calls work: fraudsters often impersonate a relative claiming an emergency like an accident or arrest to rush you for money. Remind everyone to always ask for the safe word first. Have you discussed these scam types with her yet?",
+      "Tell your family exactly how this kind of scam call works. Tell me once you have done that."
      ]
     },
     {
-     "user": "OK, we will do that next. I have completed that now.",
+     "user": "Yes, we explained to the family how impersonation and scam calls work.",
      "replies": [
-      "Good, you've told your family how this helpline works. Next, let's make sure your daughter's social media profiles are set to private. This means strangers won't be able to see who her family members are. Tell me once this is done."
+      "Good, having that conversation together makes a big difference.",
+      "Next, make sure her Instagram account is set to private so strangers cannot see her posts, follower list, or family connections. On her phone, open Instagram, go to her profile, tap the three lines in the top right corner, select Settings and privacy, tap Account privacy, and switch on Private account.",
+      "Tell me once this is done."
      ]
     },
     {
-     "user": "Yes, that step is fully done.",
+     "user": "Yes, we set her Instagram profile to private.",
      "replies": [
-      "Good, you've set your daughter's social media profiles to private. Now, let's switch on SMS and app alerts for every debit. This way, you'll see any money movement immediately. Tell me once this is done."
-     ]
-    },
-    {
-     "user": "Confirmed — step done (4).",
-     "replies": [
-      "Good, you've switched on SMS and app alerts for every debit. Now, let's lower your UPI and card limits in the app, so one bad moment cannot empty the account. Tell me once this is done."
-     ]
-    },
-    {
-     "user": "Confirmed — step done (5).",
-     "replies": [
-      "Good, you've lowered your UPI and card limits. Now, let's make sure you only call official numbers. Tell them to hang up and call back on the number already in their phone, every time. Let me know once this is done."
-     ]
-    },
-    {
-     "user": "Yes, we briefed the family on scam calls.",
-     "replies": [
-      "Good, you've briefed the family on scam calls. Now, let's lower your UPI and card limits in the app, so one bad moment cannot empty the account. Tell me once this is done."
-     ]
-    },
-    {
-     "user": "Confirmed — step done (6).",
-     "replies": [
-      "Good, you've set your payment limits. Now, let's make sure you only call official numbers. Tell them to hang up and call back on the number already in their phone, every time. Let me know once this is done."
-     ]
-    },
-    {
-     "user": "Yes, her Instagram is private now.",
-     "replies": [
-      "Good, you've set your daughter's Instagram to private. Now, for the final step, please make sure you always hang up and call back on the number already in your phone, every single time, for any official communication. Let me know once this is done."
+      "Setting her profile to private is a solid protection.",
+      "The next step is to ensure that SMS and mobile app notifications are switched on for every debit on any bank account or card she might use, so that you see any movement of money immediately. If you'd like me to take you through it step by step, just reply yes."
      ]
     },
     {
      "user": "Thank you, I have done all of that.",
      "replies": [
-      "That's wonderful to hear! You've successfully completed all the safety steps for your daughter's Instagram. You've done a great job protecting her online.",
-      "Say the code word out loud with them once. One nobody uses is one nobody remembers.",
+      "You have covered everything that needs doing right now, and putting these measures in place early makes your household much safer. To keep these habits fresh, say the code word out loud together once in a while so nobody forgets it, and agree as a family that no money ever moves on a single urgent call. You can message here any time if you run into any questions later. Is there anything else you need help with?",
       "*All done* Thanks for chatting with us. We hope that helps. Can we help with anything else?"
      ]
     }
