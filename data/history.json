@@ -245,5 +245,16 @@
   "fail": 1,
   "regression": 1,
   "fixed": 2
+ },
+ {
+  "published_at": "2026-12-08T05:21:09Z",
+  "environment": "production",
+  "environment_label": "Production",
+  "label": "Production · Pre-deploy smoke (5 demo + 15 UAT)",
+  "server": "https://boxxv3.shunyalabs.ai",
+  "pass": 15,
+  "fail": 5,
+  "regression": 4,
+  "fixed": 0
  }
 ]

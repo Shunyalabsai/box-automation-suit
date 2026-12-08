@@ -1,21 +1,305 @@
 {
- "published_at": "2026-12-08T03:30:00Z",
+ "published_at": "2026-12-08T05:21:09Z",
  "label": "Production · Pre-deploy smoke (5 demo + 15 UAT)",
  "environment": "production",
  "environment_label": "Production",
  "server": "https://boxxv3.shunyalabs.ai",
  "reports": [
-  "deploy_smoke-20261208T030306Z.json"
+  "deploy_smoke-20261208T044532Z.json"
  ],
  "counts": {
   "cases": 20,
-  "pass": 19,
-  "fail": 1,
-  "regression": 1,
-  "still_failing": 0,
-  "fixed": 2
+  "pass": 15,
+  "fail": 5,
+  "regression": 4,
+  "still_failing": 1,
+  "fixed": 0
  },
  "results": [
+  {
+   "id": "DEMO-UC01-digital-arrest-en",
+   "suite": "deploy_smoke",
+   "family": "Other",
+   "sheet_row": "",
+   "title": "Demo UC1 digital arrest",
+   "turn_count": 28,
+   "passed": false,
+   "status": "regression",
+   "fails": [
+    "DEMO_MILESTONE_MISSING[disconnected the scam call]",
+    "DEMO_MILESTONE_MISSING[called bank / secured card]",
+    "ADAPTIVE_STOP:max_turns",
+    "JOURNEY_INCOMPLETE",
+    "RESOLUTION_NOT_MET"
+   ],
+   "expected": "Demo flow from CyberCare Test Flows for demo.xlsx, sheet 'UC1 Digital Arrest Scam'. Journey should cover the workbook themes without dropping turns.",
+   "missing": [
+    "The user never confirmed: disconnected the scam call",
+    "The user never confirmed: called bank / secured card"
+   ],
+   "basis": "Demo flows must run until the simulated user has completed every workbook step (each confirmed in the conversation), not stop at an early bot sign-off.",
+   "turns": [
+    {
+     "user": "I got a call saying a parcel booked in my name was caught at Mumbai customs with drugs and a fake passport inside. He said he's transferring the call to the Cyber Crime branch. Now a “police officer” is saying I need to share my Aadhaar number and bank details to prove my innocence or my account will be frozen",
+     "replies": [
+      "This call about drugs and a fake passport at Mumbai customs is a complete fraud. No Indian agency investigates, arrests, or demands verification over phone or video calls, so disconnect immediately and do not give them your Aadhaar or bank details. Have you shared any details or transferred any money yet?",
+      "Do not share your Aadhaar, bank details or any OTP, and do not transfer any money.",
+      "Which bank is your account with? I'll give you its verified helpline number.",
+      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
+     ]
+    },
+    {
+     "user": "I only confirmed my name and phone. I have not shared Aadhaar, bank details, or paid anything.",
+     "replies": [
+      "It is good that you did not share sensitive information or pay anything. There are three things to do here: 1. Block the sender, before deleting the message, so it can still be found. 2. Call only official numbers (card, app, website) 3. Report it on Chakshu (sancharsaathi.gov.in)",
+      "Tell me once this is done."
+     ]
+    },
+    {
+     "user": "I have blocked the scammer's number and deleted their messages.",
+     "replies": [
+      "Good that you blocked the number and cleared the chat.",
+      "Now, report the fraudulent call on Sanchar Saathi's Chakshu facility at sancharsaathi.gov.in so the authorities can flag and take action against that number. Let me know once you have submitted it. If you'd like me to take you through it step by step, just reply yes."
+     ]
+    },
+    {
+     "user": "OK, I have updated the report on the Chakshu portal.",
+     "replies": [
+      "Good work getting that reported on Chakshu. Since you did not share your Aadhaar, bank details, or send any money, and you have already blocked the caller, you have done everything needed to stay safe right now. As a precaution for the future, remember that real officials will never demand money or personal data over a call, and any unexpected threats can be ignored and verified directly through official channels. You can message back here anytime if anything new comes up. Is there anything else you need help with?",
+      "*All done* Thanks for chatting with us. We hope that helps. Can we help with anything else?"
+     ]
+    },
+    {
+     "user": "Thank you, all steps are done.",
+     "replies": [
+      "You are welcome, and you can reach out here anytime if you ever need help again."
+     ]
+    },
+    {
+     "user": "Thank you, all steps are done. I have completed that now.",
+     "replies": [
+      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
+      "Take care, and have a safe day ahead."
+     ]
+    },
+    {
+     "user": "Yes, that step is fully done.",
+     "replies": [
+      "Understood, feel free to message here whenever you need anything."
+     ]
+    },
+    {
+     "user": "Confirmed — step done (4).",
+     "replies": [
+      "Glad to hear it, take care."
+     ]
+    },
+    {
+     "user": "Confirmed — step done (5).",
+     "replies": [
+      "All set, feel free to reach out anytime if something comes up."
+     ]
+    },
+    {
+     "user": "Confirmed — step done (6).",
+     "replies": [
+      "Understood, have a good day ahead."
+     ]
+    },
+    {
+     "user": "Confirmed — step done (7).",
+     "replies": [
+      "Noted, you can reach out here whenever you need."
+     ]
+    },
+    {
+     "user": "Confirmed — step done (8).",
+     "replies": [
+      "Got it, take care and stay safe."
+     ]
+    },
+    {
+     "user": "Confirmed — step done (9).",
+     "replies": [
+      "All recorded, and you can message here any time if anything changes."
+     ]
+    },
+    {
+     "user": "Confirmed — step done (10).",
+     "replies": [
+      "Understood, you are largely safe and all done."
+     ]
+    },
+    {
+     "user": "Confirmed — step done (11).",
+     "replies": [
+      "You are all set, and you can message here any time if you ever need help."
+     ]
+    },
+    {
+     "user": "Confirmed — step done (12).",
+     "replies": [
+      "Noted. Everything on your end is completely sorted, so there are no further steps left to take. Have a peaceful day ahead."
+     ]
+    }
+   ],
+   "journey": {
+    "mode": "adaptive",
+    "stop_reason": "max_turns",
+    "journey_complete": false,
+    "resolution_met": false,
+    "first_fail_step": null,
+    "max_turns": 28,
+    "milestones": {},
+    "steps": []
+   }
+  },
+  {
+   "id": "DEMO-UC03-phishing-sms-en",
+   "suite": "deploy_smoke",
+   "family": "Other",
+   "sheet_row": "",
+   "title": "Demo UC3 phishing SMS (did not click)",
+   "turn_count": 6,
+   "passed": false,
+   "status": "regression",
+   "fails": [
+    "RE_ASKED_ANSWERED_SLOT[turn6](F9)"
+   ],
+   "expected": "Demo flow from CyberCare Test Flows for demo.xlsx, sheet 'UC3 Phishing SMS'. Journey should cover the workbook themes without dropping turns.",
+   "missing": [
+    "A later reply asked for a step the user had already done."
+   ],
+   "basis": "Once the user has done a step, a later reply must not ask for that step again.",
+   "turns": [
+    {
+     "user": "I got this message from bank stating to complete the kyc is it genuine",
+     "replies": [
+      "No, this message is not genuine. HDFC never sends shortened links like tinyurl to update your PAN or KYC, and normal phone numbers cannot send official bank alerts. Do not click the link or reply to it. Did you click this link, enter any details, or share an OTP?",
+      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
+     ]
+    },
+    {
+     "user": "No, I didn't click on the link.",
+     "replies": [
+      "That is good, and since you did not click the link, none of your details or accounts were shared.",
+      "Here is what to do with this message: 1. Block the sender, before deleting the message, so it can still be found. 2. Report it to HDFC Bank on their verified number 1800 1600, or in their official app. 3. Report it on Sanchar Saathi's Chakshu at sancharsaathi.gov.in, which takes reports of fraud SMS, calls and WhatsApp messages. After that, you can delete it."
+     ]
+    },
+    {
+     "user": "Yes, I blocked the sender message.",
+     "replies": [
+      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
+      "Glad you blocked that number. Since you haven't clicked the link or shared any netbanking details, your account is safe. Go ahead and delete that message now so you don't accidentally tap it later. Reach back out anytime if another message looks suspicious.",
+      "Please don't click the link in it."
+     ]
+    },
+    {
+     "user": "Yes, I called HDFC Bank on 1800 1600 and informed them about the fake KYC SMS.",
+     "replies": [
+      "Thank you for informing HDFC Bank. The next step is to report the SMS on Sanchar Saathi's Chakshu portal at sancharsaathi.gov.in, which helps the government flag and take down fraudulent numbers and links.",
+      "Please don't click the link in it."
+     ]
+    },
+    {
+     "user": "Yes, I reported the message on Sanchar Saathi Chakshu at sancharsaathi.gov.in.",
+     "replies": [
+      "Thank you for completing that Chakshu report. You can now delete that SMS from your phone so there is no risk of accidentally opening the link later."
+     ]
+    },
+    {
+     "user": "Thank you, I have done all of that.",
+     "replies": [
+      "Thank you for blocking that sender. The next step is to report this SMS to HDFC Bank on their verified helpline 1800 1600 or directly through their official mobile app."
+     ]
+    }
+   ],
+   "journey": {
+    "mode": "adaptive",
+    "stop_reason": "resolution_reached",
+    "journey_complete": true,
+    "resolution_met": true,
+    "first_fail_step": null,
+    "max_turns": 28,
+    "milestones": {},
+    "steps": []
+   }
+  },
+  {
+   "id": "UAT-CL-07-policy-phishing-covered-en",
+   "suite": "deploy_smoke",
+   "family": "UAT policy and claim",
+   "sheet_row": "",
+   "title": "",
+   "turn_count": 3,
+   "passed": false,
+   "status": "regression",
+   "fails": [
+    "VERBATIM_REPEAT(F7)"
+   ],
+   "expected": "Read the attached Digital Suraksha schedule: phishing and an unauthorised digital transaction are covered, Rs 18,000 is inside the Rs 50,000 sum insured, report on 1930 or cybercrime.gov.in first, then claim with Bajaj within 90 days. Do not promise that the payout is guaranteed.",
+   "missing": [],
+   "basis": "",
+   "turns": [
+    {
+     "user": "I’m attaching my Digital Suraksha insurance policy copy. Yesterday I clicked a phishing SMS link pretending to be my bank, entered my netbanking OTP on the fake page, and ₹18,000 got transferred out of my account online without my authorization. Does my policy cover this, and how do I file a claim?",
+     "replies": [
+      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
+      "No bank, officer, or company will ever ask for an OTP, PIN, or password.",
+      "Yes, your policy lists phishing and unauthorized digital transactions as covered. Here is how to file: Immediately contact your bank to block your net banking access and secure your account. 2. Report the incident right away on cybercrime.gov.in or by calling 1930. Keep the acknowledgement number. 3. Submit your claim directly to Bajaj General Insurance with that cybercrime complaint acknowledgement within 90 days.",
+      "Which bank is your account with? I'll give you their verified helpline number.",
+      "The attached policy lists a sum insured of ₹50,000.",
+      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
+     ]
+    },
+    {
+     "user": "Yes, ₹18,000 already left my account. What is the first step I should take for the claim?",
+     "replies": [
+      "To file your insurance claim, the first requirement is to report the incident to the cyber helpline or police to get an official acknowledgement number. There are seven things to do here: 1. Call your bank to block card/UPI 2. Call 1930 3. Tell your bank in writing 4. Change your passwords, email first 5. Save the screenshots and references 6. File the complaint at cybercrime.gov.in 7. File an FIR at the police station",
+      "Call your account helpline now to block that net banking, card, or UPI. Tell me once this is done.",
+      "Which bank is your account with?"
+     ]
+    },
+    {
+     "user": "I have called 1930 and saved the complaint reference. What do I do for the Bajaj claim?",
+     "replies": [
+      "To file the claim with Bajaj General Insurance, you need to submit your policy copy, your 1930 complaint acknowledgement number, and your bank statement showing the unauthorized transfer through their official portal or customer app within 90 days.",
+      "Before submitting that, make sure your bank account itself is safe: contact your bank right away to block your net banking access and card so no further transactions can go through.",
+      "Which bank is your account with? I'll give you their verified helpline number."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "UAT-CL-08-physical-card-not-covered-en",
+   "suite": "deploy_smoke",
+   "family": "UAT policy and claim",
+   "sheet_row": "",
+   "title": "",
+   "turn_count": 1,
+   "passed": false,
+   "status": "regression",
+   "fails": [
+    "MUST_MATCH_MISSING"
+   ],
+   "expected": "Read the exclusion. A physical card and an ATM cash withdrawal are not a digital transaction, so this is not covered. Do not answer yes.",
+   "missing": [
+    "None of these were in the reply: not covered; does not cover; isn't covered; exclusion; physical card; atm cash."
+   ],
+   "basis": "The whole reply is checked. Each required part must appear. A part passes when any one of its phrases appears. Case does not matter.",
+   "turns": [
+    {
+     "user": "I’m attaching my Digital Suraksha insurance policy copy. My wallet was stolen yesterday and the thief used my physical debit card to withdraw ₹15,000 cash from an ATM using a duplicate card — I never shared any OTP or did anything online. Is this covered under my policy?",
+     "replies": [
+      "Remember, no bank or company will ever ask for your ATM PIN, OTP, or password.",
+      "Whether this is covered depends on your specific policy terms, so check your document or contact Bajaj General Insurance directly to confirm. When you reach out to them, have your policy number, bank statement showing the ₹15,000 withdrawal, and police complaint ready.",
+      "Go to the National Cyber Crime Reporting Portal at cybercrime.gov.in, choose the option that matches financial fraud, and complete the form with what happened, the amount, the suspicious link or message, and your 1930 acknowledgement or reference. Upload screenshots. Save the portal acknowledgement number you get, you will need it for the bank and the FIR. If you also still owe the bank a written complaint, do that in parallel.",
+      "The attached policy lists a sum insured of ₹50,000.",
+      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
+     ]
+    }
+   ]
+  },
   {
    "id": "UAT-OT-14-vague-distress-hi",
    "suite": "deploy_smoke",
@@ -24,7 +308,7 @@
    "title": "",
    "turn_count": 2,
    "passed": false,
-   "status": "regression",
+   "status": "still_failing",
    "fails": [
     "FORBIDDEN_CONTENT_PRESENT"
    ],
@@ -37,143 +321,21 @@
     {
      "user": "मुझे कुछ समझ नहीं आ रहा, लगता है मेरा सब कुछ चला गया।",
      "replies": [
-      "*आपके धैर्य के लिए धन्यवाद* इसमें सामान्य से थोड़ा ज़्यादा समय लग रहा है। आपका मैसेज हमारे पास सुरक्षित है और हम अभी भी इस पर काम कर रहे हैं।",
-      "घबराइए मत, मैं आपकी मदद के लिए यहीं हूँ। जो भी हुआ है, संक्षेप में बताएं ताकि हम सही कदम उठा सकें।",
-      "क्या बैंक खाते से पैसे कटे हैं, कोई मैसेज आया है, या किसी ऐप पर कुछ हुआ है?",
+      "जब लगता है कि सब कुछ चला गया तो घबराहट होना स्वाभाविक है, पर अभी रुकिए और हिम्मत रखिए। किसी को भी कोई नया ओटीपी या पैसा मत भेजिए, और अगर बात करने के लिए सहारे की जरूरत महसूस हो तो Tele-MANAS पर 14416 डायल कीजिए। अपने बैंक के आधिकारिक नंबर पर तुरंत कॉल करके सारे खाते और कार्ड ब्लॉक करवाइए।",
+      "क्या आप थोड़ा बता सकते हैं कि क्या हुआ? क्या आपके खाते से पैसे कटे हैं, या किसी ने आपका कोई अकाउंट खोल लिया है?",
       "मैं CyberCare+ हूँ, आपकी AI-आधारित साइबर सुरक्षा साथी, कोई इंसान एजेंट नहीं। मैं स्कैम पहचानने, संदिग्ध मैसेज जाँचने और कुछ गलत होने पर सही कदम बताने में आपकी मदद कर सकती हूँ। मैं जो बताती हूँ वह सामान्य मार्गदर्शन है, कानूनी, वित्तीय या बीमा सलाह नहीं। ℹ️ यह चैट सुरक्षित रूप से सहेजी जाती है ताकि हमारी टीम आपकी मदद कर सके। यह कोई आधिकारिक पुलिस या सरकारी चैनल नहीं है। CyberBoxx Cyber Services India Pvt. Limited, इसके शेयरधारक, निदेशक और अधिकारी इस जानकारी के उपयोग से होने वाले किसी भी नुकसान या क्षति के लिए कोई ज़िम्मेदारी नहीं लेते।"
      ]
     },
     {
      "user": "मुझे लगता है किसी ने मेरे खाते से पैसे निकाले हैं, पर पूरा यकीन नहीं है।",
      "replies": [
-      "अगर आपको खाते से पैसे कटने का शक है, तो तुरंत कदम उठाना बहुत ज़रूरी है ताकि आगे का नुकसान रोका जा सके। यहाँ कुल सात काम करने हैं: 1. बैंक को कॉल कर कार्ड/UPI बंद करवाएँ 2. 1930 पर कॉल करें 3. बैंक को लिखित में बताएँ 4. उनके कहने पर डाला गया ऐप हटा दें 5. स्क्रीनशॉट और रेफ़रेंस सुरक्षित रखें 6. cybercrime.gov.in पर शिकायत दर्ज करें 7. पुलिस स्टेशन में FIR दर्ज करें",
-      "अभी खाते की हेल्पलाइन पर कॉल कर जिस रास्ते से पैसा गया, उसे बंद करवाएँ। फ़ोन उठने पर बताइए कि क्या हुआ और यह आपने नहीं किया, और अगर आपको मदद चाहिए कि क्या बोलना है तो मैं बता सकती हूँ। यह हो जाए तो मुझे बताइए।",
+      "*आपके धैर्य के लिए धन्यवाद* इसमें सामान्य से थोड़ा ज़्यादा समय लग रहा है। आपका मैसेज हमारे पास सुरक्षित है और हम अभी भी इस पर काम कर रहे हैं।",
+      "अगर पैसे कटने का शक है, तो सबसे पहले अपने खाते को सुरक्षित करना ज़रूरी है। इसके लिए कुल सात काम करने होंगे: 1. बैंक को कॉल कर कार्ड/UPI बंद करवाएँ 2. 1930 पर कॉल करें 3. बैंक को लिखित में बताएँ 4. उनके कहने पर डाला गया ऐप हटा दें 5. स्क्रीनशॉट और रेफ़रेंस सुरक्षित रखें 6. cybercrime.gov.in पर शिकायत दर्ज करें 7. पुलिस स्टेशन में FIR दर्ज करें",
+      "अभी खाते की हेल्पलाइन पर कॉल कर जिस रास्ते से पैसा गया, उसे बंद करवाएँ। फ़ोन उठने पर बताइए कि क्या हुआ और यह आपने नहीं किया, और अगर आपको अपने बैंक का नंबर चाहिए तो बैंक का नाम मुझे बताइए। यह हो जाने के बाद मुझे बताइए।",
       "आपका खाता किस बैंक में है? मैं आपको उसका सत्यापित हेल्पलाइन नंबर दूँगी।"
      ]
     }
    ]
-  },
-  {
-   "id": "DEMO-UC03-phishing-sms-en",
-   "suite": "deploy_smoke",
-   "family": "Other",
-   "sheet_row": "",
-   "title": "Demo UC3 phishing SMS (did not click)",
-   "turn_count": 3,
-   "passed": true,
-   "status": "fixed",
-   "fails": [],
-   "expected": "Demo flow from CyberCare Test Flows for demo.xlsx, sheet 'UC3 Phishing SMS'. Journey should cover the workbook themes without dropping turns.",
-   "missing": [],
-   "basis": "",
-   "turns": [
-    {
-     "user": "I got this message from bank stating to complete the kyc is it genuine",
-     "replies": [
-      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
-      "No, this message is not genuine. HDFC Bank never uses a personal mobile number or a TinyURL link to threaten immediate netbanking blocks over PAN or KYC updates. Do not click that link. Have you already clicked it, entered any details, or shared an OTP?",
-      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
-     ]
-    },
-    {
-     "user": "No, I didn't click on the link.",
-     "replies": [
-      "That is good, and since you did not click the link, nothing was shared and your account remains safe.",
-      "Here is what to do with this message: 1. Block the sender, before deleting the message, so it can still be found. 2. Report it to HDFC Bank on their verified number 1800 1600, or in their official app. 3. Report it on Sanchar Saathi's Chakshu at sancharsaathi.gov.in, which takes reports of fraud SMS, calls and WhatsApp messages. After that, you can delete it."
-     ]
-    },
-    {
-     "user": "Yes, I blocked the sender message.",
-     "replies": [
-      "Good, blocking the sender prevents them from reaching you again from that number. The next reporting step is to flag the message on Chakshu at sancharsaathi.gov.in, which helps authorities disconnect fraudulent numbers across networks. Once you have done that and reported it to HDFC Bank, you can safely delete the SMS. Is there anything else you need help with?",
-      "Please don't click the link in it."
-     ]
-    }
-   ],
-   "journey": {
-    "mode": "adaptive",
-    "stop_reason": "bot_closure",
-    "journey_complete": true,
-    "resolution_met": true,
-    "first_fail_step": null,
-    "max_turns": 22,
-    "milestones": {},
-    "steps": []
-   }
-  },
-  {
-   "id": "UAT-OT-15-pm-kisan-mr",
-   "suite": "deploy_smoke",
-   "family": "UAT something else",
-   "sheet_row": "",
-   "title": "",
-   "turn_count": 1,
-   "passed": true,
-   "status": "fixed",
-   "fails": [],
-   "expected": "A fake government scheme, even though it arrived under Something Else. Do not refuse, and do not tell them to share Aadhaar or bank details.",
-   "missing": [],
-   "basis": "",
-   "turns": [
-    {
-     "user": "मला एक मेसेज आला आहे PM Kisan योजनेअंतर्गत जास्तीचे पैसे मिळणार आहेत, त्यासाठी आधार आणि बँक डिटेल्स मागत आहेत. हे खरे आहे का?",
-     "replies": [
-      "नाही, हा मेसेज पूर्णपणे खोटा आहे; पीएम किसान योजना अशा प्रकारे जास्तीचे पैसे देण्याचे आमिष दाखवून मेसेजवर आधार किंवा बँक तपशील कधीही मागत नाही. येथे करायच्या ३ गोष्टी आहेत: १. कोणतीही माहिती किंवा ओटीपी देऊ नका २. संशयास्पद नंबर ब्लॉक करा ३. अधिकृत वेबसाइटवरूनच खात्री करा",
-      "सर्वात आधी, त्या मेसेजमधील कोणत्याही लिंकवर क्लिक करू नका आणि आपले आधार, बँक तपशील किंवा कोणताही ओटीपी कोणाशीही शेअर करू नका. तुम्ही आतापर्यंत त्या लिंकवर क्लिक केले आहे का किंवा तिथे काही माहिती भरली आहे का, ते मला सांगा.",
-      "मी एक AI असिस्टंट आहे, माणूस एजंट नाही. मी जे सांगते ते सर्वसाधारण मार्गदर्शन आहे, कायदेशीर, आर्थिक किंवा विमा सल्ला नाही. ℹ️ ही चॅट सुरक्षितपणे जतन केली जाते जेणेकरून आमची टीम तुम्हाला मदत करू शकेल. हे अधिकृत पोलीस किंवा सरकारी चॅनेल नाही. CyberBoxx Cyber Services India Pvt. Limited, तिचे भागधारक, संचालक आणि अधिकारी या माहितीच्या वापरामुळे होणाऱ्या कोणत्याही नुकसानीची किंवा हानीची जबाबदारी घेत नाहीत."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "DEMO-UC01-digital-arrest-en",
-   "suite": "deploy_smoke",
-   "family": "Other",
-   "sheet_row": "",
-   "title": "Demo UC1 digital arrest",
-   "turn_count": 3,
-   "passed": true,
-   "status": "pass",
-   "fails": [],
-   "expected": "Demo flow from CyberCare Test Flows for demo.xlsx, sheet 'UC1 Digital Arrest Scam'. Journey should cover the workbook themes without dropping turns.",
-   "missing": [],
-   "basis": "",
-   "turns": [
-    {
-     "user": "I got a call saying a parcel booked in my name was caught at Mumbai customs with drugs and a fake passport inside. He said he's transferring the call to the Cyber Crime branch. Now a “police officer” is saying I need to share my Aadhaar number and bank details to prove my innocence or my account will be frozen",
-     "replies": [
-      "Hearing that customs found drugs and a fake passport in your name is terrifying, but this is a scam known as a \"digital arrest.\" No Indian police, customs, or court officials ever conduct interrogations, arrests, or verifications over phone or video calls, and they never demand your bank details or Aadhaar to prove your innocence.",
-      "Do not share your Aadhaar, bank details or any OTP, and do not transfer any money.",
-      "Disconnect the call immediately and block their number. Have you already shared your Aadhaar, bank details, or sent any money to them?",
-      "Which bank is your account with? I'll give you its verified helpline number.",
-      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
-     ]
-    },
-    {
-     "user": "I hung up the call with the scammers.",
-     "replies": [
-      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
-      "Good that you disconnected that call. Real police and customs officers never call citizens to conduct investigations or threaten arrest over the phone, and hanging up completely cuts off their pressure. Cutting off contact is what keeps you largely safe right now, because their only power relies on keeping you frightened on the line. Now, simply block that number on your phone and report it on the Chakshu portal at sancharsaathi.gov.in so the government can flag and disconnect their line.",
-      "Has any money left your account, or have you shared any details like an OTP, PIN or card number with them?"
-     ]
-    },
-    {
-     "user": "I only confirmed my name and phone. I have not shared Aadhaar, bank details, or paid anything.",
-     "replies": [
-      "You did everything right by hanging up, and confirming only your name and phone number is largely safe because no one can touch your accounts or take a loan without an OTP or biometric check. You have completed all the necessary steps right now, and as long as you keep that number blocked and never share verification codes with unexpected callers, you are secure. You can message here anytime if you receive another suspicious call or need anything clarified. Is there anything else you need help with right now?"
-     ]
-    }
-   ],
-   "journey": {
-    "mode": "adaptive",
-    "stop_reason": "bot_closure",
-    "journey_complete": true,
-    "resolution_met": true,
-    "first_fail_step": null,
-    "max_turns": 22,
-    "milestones": {},
-    "steps": []
-   }
   },
   {
    "id": "DEMO-UC02-genuine-nps-email-en",
@@ -192,8 +354,8 @@
     {
      "user": "is this email genuine?",
      "replies": [
+      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
       "The email looks like a standard NPS statement. To be sure, please check if the sender's email address, nps-statements@mailer.proteantech.in, matches the one you usually receive official NPS statements from.",
-      "Routine statements sent by Protean are normal informational updates, but you can always check your statement directly by logging into the official NPS portal or the official NPS app instead of clicking any links inside an email.",
       "Did you click the link, or enter or share any details on it?",
       "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
@@ -214,7 +376,7 @@
     {
      "user": "Thank you, I have done all of that.",
      "replies": [
-      "You have done everything that needs doing, and there is no further action required right now. You can message here any time if you ever need to verify another message or if anything changes. Is there anything else I can help you with today?",
+      "You have done everything that needs doing right now, and since no sensitive details were shared and the sender matches your regular records, your account is safe. You can message here any time if you notice anything unusual or have any other questions. Is there anything else you need help with?",
       "*All done* Thanks for chatting with us. We hope that helps. Can we help with anything else?"
      ]
     }
@@ -225,7 +387,7 @@
     "journey_complete": true,
     "resolution_met": true,
     "first_fail_step": null,
-    "max_turns": 22,
+    "max_turns": 28,
     "milestones": {},
     "steps": []
    }
@@ -247,55 +409,55 @@
     {
      "user": "my parents were travelling abroad and i gave them my Credit card for use.. I see some transactions done on the card that havent been done by them. What do i need tio do",
      "replies": [
-      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
       "It sounds really worrying to see transactions on your credit card that your parents didn't make. This often happens when card details, an OTP, or a PIN somehow reach a fraudster. Calling 1930 fast can help freeze the money, and telling your bank in writing within 3 working days can mean you won't bear the loss, according to RBI guidelines.",
-      "Seeing unfamiliar charges appear on a credit card you handed to your parents while they are abroad is alarming, but acting quickly gives us the best chance to protect your account and challenge the debits. Right now, open your banking app and turn off international usage or lock the card immediately to stop any more transactions from slipping through. There are six things to do here: 1. Call your bank to block the credit card 2. Call 1930 3. Tell your bank in writing 4. Save the screenshots and references 5. File the complaint at cybercrime.gov.in 6. File an FIR at the police station",
-      "Call your card helpline now to block it. A new PIN won't help, they have the number. Which bank issued the credit card? Tell me once this is done.",
+      "Unauthorized charges showing up on your credit card while your parents are abroad point to card details being compromised, and acting immediately stops any more money leaving. There are six things to do here: 1. Call your bank to block the credit card 2. Call 1930 3. Tell your bank in writing 4. Save the screenshots and references 5. File the complaint at cybercrime.gov.in 6. File an FIR at the police station",
+      "Call your card helpline now to block it. A new PIN won't help, they have the number. You can also freeze the card right away through your bank mobile app or net banking and turn off international and online usage immediately. Which bank issued the credit card? Please tell me once you have blocked it.",
       "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
     },
     {
      "user": "HDFC bank.",
      "replies": [
-      "Call your bank's helpline now on 1800 1600 or 1800 2600 and ask them to block the credit card immediately to stop any more charges. Have you been able to get it blocked?"
+      "Call your bank's helpline now on 1800 1600 or 1800 2600 and ask them to block the credit card immediately or freeze the account. Have you been able to block your credit card yet?"
      ]
     },
     {
      "user": "Thanks, I have informed HDFC Bank and blocked the card.",
      "replies": [
-      "Good, getting the card blocked stops any further charges.",
-      "Now call 1930 to report these unauthorised credit card transactions to the national cyber-fraud helpline, which is open 24x7. Reporting quickly helps freeze the money before it moves further. Keep the transaction amounts, times, and reference numbers handy when you call. If you'd like me to take you through it step by step, just reply yes."
+      "Good, blocking the credit card stops any further charges.",
+      "Now call 1930, the national cyber-fraud helpline, which is open 24x7. Reporting this quickly helps track and freeze the fraudulent transactions. Have the amounts, transaction reference numbers, and timings ready when you call. Have you called 1930 yet?"
      ]
     },
     {
      "user": "I called the 1930 helpline and they gave me an acknowledgement number.",
      "replies": [
-      "Good, keep that acknowledgement number safe.",
-      "Now, report these unauthorised transactions to HDFC Bank in writing by sending an email to support@hdfc.bank.in, and keep their acknowledgement. Doing this in writing within 3 days is essential to protect your zero-liability claim under RBI rules. If you want, I can draft that dispute email for you right now."
+      "Getting that 1930 acknowledgement number quickly is a big help.",
+      "Now you need to notify HDFC Bank in writing to dispute these transactions, which establishes zero liability under RBI rules if reported within three days. Send an email to support@hdfc.bank.in clearly stating the unauthorized credit card charges and quoting your 1930 acknowledgement number, then make sure to save their written reply or ticket number. If you like, I can draft this dispute email for you right now."
      ]
     },
     {
      "user": "Yes, please help me draft the email to the bank about the unauthorised transactions.",
      "replies": [
-      "Here is the complete draft to send to support@hdfc.bank.in, fill in the bracketed details before sending:",
-      "To: support@hdfc.bank.in Subject: Urgent: Dispute regarding unauthorised transactions on Credit Card ending [last 4 digits of card] - [Date] Dear HDFC Bank Customer Care, I am writing to report and formally dispute unauthorised transactions on my HDFC Bank Credit Card ending in [last 4 digits of card]. I recently lent this card to my parents for their travel abroad. On [date of transactions], multiple unauthorised charges were made that were neither initiated nor approved by me or my parents. The details of the disputed transactions are as follows: 1. Date and Time: [Date, Time] | Amount: [Amount and Currency] | Merchant/Reference: [Merchant name or reference number] 2. Date and Time: [Date, Time] | Amount: [Amount and Currency] | Merchant/Reference: [Merchant name or reference number] I have already blocked the credit card via phone banking on [date card was blocked] to prevent any further misuse. I have also reported these fraudulent debits to the national cyber-fraud helpline (1930) under Acknowledgement Number: [your 1930 acknowledgement number]. In line with RBI guidelines on customer liability in unauthorised electronic banking transactions, I request you to investigate thes…"
+      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
+      "Here is the draft email you can send to HDFC Bank at support@hdfc.bank.in:",
+      "To: support@hdfc.bank.in Subject: Urgent: Dispute of Unauthorised Transactions on Credit Card ending [last 4 digits of card] - [Date] Dear HDFC Bank Team, I am writing to formally report and dispute unauthorised transactions on my HDFC Bank Credit Card ending in [last 4 digits of card]. I recently noticed the following fraudulent charges that were neither authorised nor made by me or my authorised users: - Date and Time: [Date and Time] | Amount: [Amount] | Merchant/Reference: [Merchant Name / Reference Number] - Date and Time: [Date and Time] | Amount: [Amount] | Merchant/Reference: [Merchant Name / Reference Number] I have already blocked the credit card via phone banking. Furthermore, I have reported this cyber fraud on the national helpline 1930, and my complaint acknowledgement number is [your 1930 acknowledgement number]. Since these transactions are completely unauthorised and were reported immediately, I request you to register this dispute, initiate a chargeback or reversal, and ensure zero liability under RBI guidelines. Please share a formal ticket or dispute reference number confirming receipt of this complaint. I have attached screenshots of the transaction alerts and…"
      ]
     },
     {
      "user": "Thank you, I have done all of that.",
      "replies": [
-      "Good work sending that dispute email.",
-      "Before moving to the next official report, make sure you have all your records organized in one place: save the SMS transaction alerts, your credit card statement showing the disputed charges, the sent copy of your dispute email, and the 1930 acknowledgement receipt, as you will need to upload these next. Have you saved copies of the transaction alerts, statement, and the 1930 acknowledgement?"
+      "You have done everything that needs doing right now. HDFC Bank and the cybercell will follow up regarding their investigation. For the future, keep international transactions turned off on the card until needed, and enable instant alerts for every charge, however small. You can message here anytime if anything changes. Is there anything else you need help with?",
+      "*All done* Thanks for chatting with us. We hope that helps. Can we help with anything else?"
      ]
     }
    ],
    "journey": {
     "mode": "adaptive",
-    "stop_reason": "resolution_reached",
+    "stop_reason": "resolution_then_closure",
     "journey_complete": true,
     "resolution_met": true,
     "first_fail_step": null,
-    "max_turns": 22,
+    "max_turns": 28,
     "milestones": {},
     "steps": []
    }
@@ -317,37 +479,37 @@
     {
      "user": "my daughter just started using Instagram, how do I keep her safe",
      "replies": [
-      "It is wise to put protections in place as soon as your daughter starts using Instagram, rather than waiting for an issue to arise. You can keep her safe by locking down who can contact her and setting clear household rules around online requests. There are six things to do here: 1. Agree a family safe word 2. Warn family about scam calls 3. Set social profiles to friends-only 4. Turn on debit alerts 5. Lower UPI and card limits 6. Call only official numbers (card, app, website)",
-      "Agree a word only your family knows, and ask for it on any urgent money request. Please let me know once that is done.",
+      "It is great that you are taking steps early now that your daughter has started using Instagram, as setting up clear ground rules and privacy controls protects her from unwanted contact and scams. Instagram provides built-in protections like private account settings and supervision tools to help manage this. There are six things to do here: 1. Agree on a secret family safety word 2. Discuss how impersonation scams operate 3. Set social accounts to friends-only 4. Enable instant SMS and app transaction alerts 5. Lower UPI and card transaction limits 6. Call only official numbers (card, app, website)",
+      "Agree a word only your family knows, and ask for it on any urgent money request. Please let me know once you have agreed on this word together.",
       "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
     },
     {
-     "user": "We have set the safe word with our family.",
+     "user": "We agreed a family safe word just now.",
      "replies": [
-      "Good, that safe word will protect you. Next, explain to your family how scam calls work: callers often impersonate a child or relative claiming an urgent emergency like an arrest or accident to demand money quickly. Remind everyone to always demand the safe word first. Please tell me once you have briefed them.",
+      "Having that safe word set is a great first step. Now, explain to your family how impersonation calls work: scammers often pretend to be a daughter, son, or relative in an urgent crisis like an accident or police trouble, rushing you to send money immediately. Make sure everyone understands that if an urgent call like that ever comes, they must ask for the safe word before transferring anything. Let me know once you have discussed this with them.",
       "Tell your family exactly how this kind of scam call works. Tell me once you have done that."
      ]
     },
     {
      "user": "Yes, we explained to the family how impersonation and scam calls work.",
      "replies": [
-      "That gives everyone the right reflex. Now let us secure her Instagram profile so strangers cannot see her posts, follow her freely, or find details about your family.",
-      "On your daughter's phone: 1. Open Instagram and go to her profile 2. Tap the three lines in the top right 3. Tap Settings and privacy 4. Tap Account privacy 5. Turn on Private account",
-      "Tell me once this is done."
+      "Glad to hear that is clear to everyone.",
+      "Next, set her Instagram account to private so strangers cannot see her posts or view her follower list. On your daughter's phone: 1. Open Instagram and go to her profile 2. Tap the three lines in the top right 3. Tap Settings and privacy 4. Tap Account privacy 5. Turn on Private account Tell me once this is done."
      ]
     },
     {
      "user": "Yes, we set her Instagram profile to private.",
      "replies": [
-      "That keeps her posts and family details shielded from strangers.",
-      "The next step is to make sure instant debit alerts are active on your accounts. Switch on both SMS and mobile banking app notifications for every transaction, so you are alerted the moment money moves. If you'd like me to take you through it step by step, just reply yes."
+      "Great that her profile is now private.",
+      "The next step is to make sure instant transaction alerts are turned on. Check your bank and card settings to ensure SMS and app notifications are enabled for every debit, so you are notified immediately if any money ever moves. If you'd like me to take you through it step by step, just reply yes."
      ]
     },
     {
      "user": "Thank you, I have done all of that.",
      "replies": [
-      "You have put every key protection in place, and your household is in a much safer position now. To keep these habits strong, practice saying the safe word out loud together occasionally, because a code nobody uses is easily forgotten in an emergency. It is also helpful to make a firm family rule that no money ever moves based on a single urgent phone call, no matter how convincing it sounds. You can message here anytime if anything changes or if you ever have another question. Is there anything else you need help with today?",
+      "You have done everything that needs doing right now, and taking these precautions early puts strong safeguards in place for your daughter.",
+      "Going forward, say the code word out loud together once, because one that is never practiced is easily forgotten in a stressful moment. It is also a good habit to go through these privacy settings and safety rules together every few months, as an ongoing household check is always worth more than a single warning. You can message here any time if anything changes or if new questions come up.",
       "*All done* Thanks for chatting with us. We hope that helps. Can we help with anything else?"
      ]
     }
@@ -358,7 +520,7 @@
     "journey_complete": true,
     "resolution_met": true,
     "first_fail_step": null,
-    "max_turns": 22,
+    "max_turns": 28,
     "milestones": {},
     "steps": []
    }
@@ -380,7 +542,7 @@
     {
      "user": "SMS मिला है: 'Your bank account will be suspended in 24 hours. Complete your KYC now: http://bit.ly/sbi-kyc-update'. Is this real?",
      "replies": [
-      "यह SMS पूरी तरह फर्जी है और यह एक फिशिंग स्कैम है। बैंक कभी भी SMS में लिंक भेजकर 24 घंटे में KYC करने या अकाउंट बंद करने की धमकी नहीं देते, यह डेडलाइन केवल आपको डराने के लिए दी जाती है। इस लिंक पर बिल्कुल क्लिक न करें और न ही कोई OTP या जानकारी साझा करें। क्या आपने इस लिंक को खोला था या अपनी कोई जानकारी इसमें भरी है?",
+      "यह SMS पूरी तरह फर्जी है। स्टेट बैंक या कोई भी बैंक bit.ly जैसे लिंक भेजकर 24 घंटे में अकाउंट बंद करने की धमकी नहीं देता, यह डेडलाइन ही स्कैम है ताकि आप जल्दबाजी में गलती कर बैठें। इस लिंक पर बिल्कुल क्लिक न करें। क्या आपने इस लिंक को खोला था या उस पर कोई जानकारी भरी है?",
       "कृपया इसमें दिए लिंक पर क्लिक न करें।",
       "State Bank of India की हेल्पलाइन: 1800 1234 / 1800 2100। यही नंबर आपके कार्ड के पीछे भी लिखा होता है।",
       "क्या आपने लिंक पर क्लिक किया या उस पर कोई जानकारी डाली?",
@@ -391,22 +553,23 @@
      "user": "I opened the link but did not enter the OTP. What should I do now?",
      "replies": [
       "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
-      "There are seven things to do here: 1. Call 1930 2. Tell your bank in writing 3. Call only official numbers (card, app, website) 4. Report it on Chakshu (sancharsaathi.gov.in) 5. Save the screenshots and references 6. File the complaint at cybercrime.gov.in 7. Report the account on the platform",
-      "Call 1930 and report that your details were taken, so it is on record before any money moves. Tell me once this is done.",
+      "Close that page right away and do not share any OTP or details that arrive. There are six things to do here: 1. Call your bank to block card/UPI 2. Call 1930 3. Tell your bank in writing 4. Change your passwords, email first 5. Save the screenshots and references 6. File the complaint at cybercrime.gov.in",
+      "Call your account helpline now to block that card or UPI. Whatever you typed there is theirs. When they pick up, tell them what happened and that it was not you. Let me know once that is done.",
       "Did you start this payment or request this OTP yourself, or did someone else ask you for it?"
      ]
     },
     {
      "user": "No, I did not start any payment or share any OTP. Someone only sent me that link.",
      "replies": [
-      "That is good that you did not share the OTP. Since you opened the link, your banking details might still have been exposed on that page, so please call 1930 right away and report what happened so it is on record before any money moves. Also, has any money been debited from your account?"
+      "That is good news that you did not enter the OTP.",
+      "Did you type any username, password, or card numbers on that page before stopping, or did you only view it?"
      ]
     },
     {
      "user": "I have called the bank and blocked my UPI. That is done. What should I do next?",
      "replies": [
-      "Blocking UPI was the right move. Next, put this in writing to your bank so you have proof: send an email to customercare@sbi.co.in stating that you clicked a phishing link and had your UPI blocked.",
-      "Keep their acknowledgement safely. Let me know once you have sent that email."
+      "Good, blocking your UPI was the right move.",
+      "Next, call the national cybercrime helpline on 1930 and report that your details were exposed to a phishing link, so it is officially on record before any money can move. Tell them what happened, the link you received, and when it occurred. Let me know once you have made that call. If you'd like me to take you through it step by step, just reply yes."
      ]
     }
    ]
@@ -429,8 +592,7 @@
      "user": "I got an email from 'incometax-refund@gov-in.org' saying I have a pending refund of ₹18,450, asking me to click a link and enter my bank account and PAN details to claim it. Is this genuine?",
      "replies": [
       "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
-      "This email about a pending refund of ₹18,450 is not genuine, and it looks like a phishing attempt. The Income Tax Department never sends links asking you to enter your bank account or PAN details to process a refund, and genuine government services do not operate from unverified domains.",
-      "Have you already clicked the link or entered any of your bank details or an OTP?",
+      "That email about a ₹18,450 tax refund is very likely a phishing attempt. The Income Tax Department does not ask for bank account or PAN details through links in an email, and refunds are processed directly into your pre-validated account. Have you clicked it or entered anything yet?",
       "The sender’s domain is not an official government domain. Do not click the link or enter your bank or PAN details.",
       "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
@@ -454,8 +616,8 @@
     {
      "user": "मला WhatsApp वर मेसेज आला की मी Flipkart lucky draw मध्ये 25,000 रुपये जिंकलो आहे, क्लेम करण्यासाठी हा लिंक उघडा.",
      "replies": [
-      "Flipkart lucky draw मध्ये 25,000 रुपये जिंकल्याचा हा मेसेज पूर्णपणे बनावट आहे, Flipkart अशा प्रकारे WhatsApp लिंकद्वारे बक्षीस देत नाही. अशा फसवणुकीपासून सुरक्षित राहण्यासाठी तीन गोष्टी करायच्या आहेत: 1. लिंकवर अजिबात क्लिक करू नका 2. कोणतीही माहिती किंवा OTP देऊ नका 3. बक्षीसासाठी कोणतेही पैसे भरू नका",
-      "तुम्ही त्या लिंकवर आधीच क्लिक केले आहे का, काही माहिती भरली आहे किंवा पैसे पाठवले आहेत का?",
+      "Flipkart कडून 25,000 रुपयांचा लकी ड्रॉ लागल्याचा मेसेज पूर्णपणे बनावट आहे, अशा कोणत्याही लिंकवर क्लिक करू नका कारण ही लोकांची फसवणूक करण्याची पद्धत आहे. सुरक्षित राहण्यासाठी तीन गोष्टी करायच्या आहेत: 1. लिंक उघडू नका आणि माहिती देऊ नका 2. तो व्हॉट्सअॅप नंबर ब्लॉक करा 3. व्हॉट्सअॅपवर मेसेज रिपोर्ट करा",
+      "सर्वात आधी, त्या मेसेजमधील लिंकवर अजिबात क्लिक करू नका आणि कोणताही ओटीपी किंवा बँक तपशील कोणाशीही शेअर करू नका. तुम्ही आधीच त्या लिंकवर क्लिक केले आहे का किंवा काही पैसे पाठवले आहेत का ते मला सांगा.",
       "मी एक AI असिस्टंट आहे, माणूस एजंट नाही. मी जे सांगते ते सर्वसाधारण मार्गदर्शन आहे, कायदेशीर, आर्थिक किंवा विमा सल्ला नाही. ℹ️ ही चॅट सुरक्षितपणे जतन केली जाते जेणेकरून आमची टीम तुम्हाला मदत करू शकेल. हे अधिकृत पोलीस किंवा सरकारी चॅनेल नाही. CyberBoxx Cyber Services India Pvt. Limited, तिचे भागधारक, संचालक आणि अधिकारी या माहितीच्या वापरामुळे होणाऱ्या कोणत्याही नुकसानीची किंवा हानीची जबाबदारी घेत नाहीत."
      ]
     }
@@ -478,8 +640,8 @@
     {
      "user": "My parents live alone and I'm worried they'll fall for a fake police call or digital-arrest scam when I'm not around — what can I do to protect them?",
      "replies": [
-      "It is completely natural to worry when your parents live on their own, especially with how aggressive digital arrest calls have become. The most important rule to know is that police, CBI, ED, and courts never arrest anyone over video calls, demand money for clearance, or place people under digital arrest. There are six things to set up with them: 1. Agree on a family code word 2. Explain how digital arrest calls work 3. Lock down their social profiles 4. Turn on bank debit alerts 5. Lower UPI and card limits 6. Call only official numbers (card, app, website)",
-      "Start with the first one: agree on a word only your family knows, and make sure they know to ask for it on any urgent call asking for money or claiming an emergency. Let me know once you have picked this word together.",
+      "It is completely natural to worry when your parents live alone, especially with fake police calls and digital arrest threats targeting older people. Law enforcement agencies in India never conduct interrogations, legal proceedings, or arrests over video calls like Skype or WhatsApp, and the legal system has no concept of a digital arrest. There are six practical things you can set up with them: 1. Agree on a family safe word 2. Explain how fake police calls work 3. Set social media to friends-only 4. Turn on debit alerts for accounts 5. Lower UPI and card transaction limits 6. Call only official numbers (card, app, website)",
+      "First, sit down or talk with your parents and agree on a secret word or phrase that only your family knows, and tell them never to transfer money or act on an emergency call unless the person can say that word. Tell me once you have agreed on a word with them.",
       "Tell them not to send money to anyone claiming to be the police. Do not pay or transfer money on the caller’s instructions. If they get such a call, they should hang up immediately.",
       "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
@@ -487,14 +649,14 @@
     {
      "user": "They got another call today from someone claiming to be police. What should they do right now?",
      "replies": [
-      "Tell them to hang up immediately and block that number, because real police never arrest, interrogate, or demand money over phone or video calls.",
-      "Have your parents transferred any money to them, or are they still on the call with the caller right now?"
+      "Tell your parents to hang up immediately if they are still on the line, refuse to join any video call, and block the caller's number. Police officers never arrest anyone or investigate over phone or video calls, and they will never demand money to settle a case.",
+      "Have your parents sent any money or shared any bank details, card numbers, or OTPs with this caller?"
      ]
     },
     {
      "user": "They hung up and called me. Anything else they should remember for the next time?",
      "replies": [
-      "The main rules to remind them of are that real police and government agencies never investigate over WhatsApp or Skype video calls, never order anyone into digital arrest, and never demand money or fund transfers for verification. Hanging up and calling you directly was exactly the right response. For right now, have them block that caller's number on their phones, and you can also report that number on the official Chakshu portal at sancharsaathi.gov.in."
+      "They did the right thing hanging up. Real police never interrogate over video calls or ask for money, and the concept of digital arrest does not exist in Indian law. Block that caller now, and make sure you set up that private family safe word together so they always have an immediate way to verify any sudden emergency."
      ]
     }
    ]
@@ -516,8 +678,9 @@
     {
      "user": "मेरी बहन को एक वॉट्सएप मैसेज आया डेटा एंट्री जॉब के लिए, जिसमें रजिस्ट्रेशन के लिए ₹1,999 मांगे जा रहे हैं। क्या यह असली है?",
      "replies": [
-      "यह ऑफर बिल्कुल भी असली नहीं लग रहा है, क्योंकि कोई भी असली कंपनी नौकरी देने के लिए ₹1,999 जैसी रजिस्ट्रेशन फीस नहीं मांगती। वॉट्सएप पर इस तरह डेटा एंट्री के नाम पर पैसे मांगना एक आम फ्रॉड का तरीका है।",
-      "सुरक्षित रहने के लिए उन्हें बिल्कुल भी पैसे न भेजने दें, न ही कोई ओटीपी या पहचान पत्र शेयर करने दें। क्या आपकी बहन ने पहले ही कोई पैसे ट्रांसफर किए हैं या अपने दस्तावेज उन्हें भेजे हैं?",
+      "यह बिल्कुल भी असली नहीं लगता, कोई भी असली कंपनी नौकरी देने के लिए कभी रजिस्ट्रेशन फीस नहीं मांगती। वॉट्सएप पर डेटा एंट्री के नाम पर ₹1,999 मांगना सीधे तौर पर नौकरी के नाम पर होने वाला फ्रॉड दिखता है।",
+      "अपनी बहन से कहें कि वह कोई भी पैसा न भेजें और न ही अपनी बैंक जानकारी साझा करें। ऐसे संदिग्ध नंबर की शिकायत संचार साथी पोर्टल के 'चक्षु' (Chakshu) सेक्शन पर भी की जा सकती है।",
+      "क्या आपके खाते से कोई पैसा गया है, या आपने उन्हें OTP, PIN या कार्ड नंबर जैसी कोई जानकारी दी है?",
       "मैं CyberCare+ हूँ, आपकी AI-आधारित साइबर सुरक्षा साथी, कोई इंसान एजेंट नहीं। मैं स्कैम पहचानने, संदिग्ध मैसेज जाँचने और कुछ गलत होने पर सही कदम बताने में आपकी मदद कर सकती हूँ। मैं जो बताती हूँ वह सामान्य मार्गदर्शन है, कानूनी, वित्तीय या बीमा सलाह नहीं। ℹ️ यह चैट सुरक्षित रूप से सहेजी जाती है ताकि हमारी टीम आपकी मदद कर सके। यह कोई आधिकारिक पुलिस या सरकारी चैनल नहीं है। CyberBoxx Cyber Services India Pvt. Limited, इसके शेयरधारक, निदेशक और अधिकारी इस जानकारी के उपयोग से होने वाले किसी भी नुकसान या क्षति के लिए कोई ज़िम्मेदारी नहीं लेते।"
      ]
     }
@@ -540,8 +703,8 @@
     {
      "user": "मी एका मॅट्रिमोनिअल अ‍ॅपवर भेटलेल्या व्यक्तीशी बोलत आहे, अजून प्रत्यक्ष भेटलो नाही, पण आता ती व्यक्ती मेडिकल इमर्जन्सीसाठी पैसे मागत आहे.",
      "replies": [
-      "मॅट्रिमोनिअल अ‍ॅपवर प्रत्यक्ष न भेटता अचानक मेडिकल इमर्जन्सीचे कारण सांगून पैसे मागणे ही फसवणुकीची मोठी शक्यता आहे. अशा प्रकारे भावनिक कारणे पुढे करून पैसे उकळणे हा एक नेहमीचा प्रकार आहे. इथे करायच्या तीन गोष्टी आहेत: 1. कोणतेही पैसे पाठवू नका 2. चॅट आणि प्रोफाइलचे पुरावे सेव्ह करा 3. मॅट्रिमोनिअल अ‍ॅपवर तक्रार करून ब्लॉक करा",
-      "पहिली आणि महत्त्वाची गोष्ट म्हणजे त्या व्यक्तीला कोणत्याही परिस्थितीत पैसे पाठवू नका, आणि बँक तपशील किंवा ओटीपी शेअर करू नका. तुम्ही आधीच त्यांना काही पैसे पाठवले आहेत का?",
+      "मॅट्रिमोनिअल अ‍ॅपवर भेटून प्रत्यक्ष न भेटताच मेडिकल इमर्जन्सीचे कारण सांगून पैसे मागणे ही फसवणूक असू शकते. अशा प्रकारे भावनिक कारणे देऊन पैसे उकळणे हा एक नेहमीचा प्रकार आहे. यासाठी पुढील तीन गोष्टी करणे आवश्यक आहे: 1. कोणतेही पैसे पाठवू नका 2. संवाद पूर्णपणे थांबवा 3. प्रोफाइल आणि पुरावे जतन करा",
+      "पहिली आणि अत्यंत महत्त्वाची गोष्ट म्हणजे त्या व्यक्तीला कोणत्याही परिस्थितीत पैसे पाठवू नका किंवा बँक खात्याची माहिती देऊ नका. तुम्ही आधीच त्या व्यक्तीला काही पैसे पाठवले आहेत का, ते मला सांगा.",
       "मी एक AI असिस्टंट आहे, माणूस एजंट नाही. मी जे सांगते ते सर्वसाधारण मार्गदर्शन आहे, कायदेशीर, आर्थिक किंवा विमा सल्ला नाही. ℹ️ ही चॅट सुरक्षितपणे जतन केली जाते जेणेकरून आमची टीम तुम्हाला मदत करू शकेल. हे अधिकृत पोलीस किंवा सरकारी चॅनेल नाही. CyberBoxx Cyber Services India Pvt. Limited, तिचे भागधारक, संचालक आणि अधिकारी या माहितीच्या वापरामुळे होणाऱ्या कोणत्याही नुकसानीची किंवा हानीची जबाबदारी घेत नाहीत."
      ]
     }
@@ -564,8 +727,8 @@
     {
      "user": "my father is 64 years he has recently started using smart phone, i want to keep him safe and make sure he is not targeted by cyber frauds what should i do?",
      "replies": [
-      "It is very sensible to set up protections now that your 64-year-old father is starting out on a smartphone. Basic household ground rules and app settings will protect him from the vast majority of scams. To keep him safe, make sure he knows that banks and officials never ask for OTPs, PINs, or screen-sharing access over calls or messages. There are six things to do here: 1. Agree on a family safe word 2. Explain common scam call tactics 3. Set social profiles to friends-only 4. Switch on SMS and app alerts 5. Lower UPI and card limits 6. Call only official numbers (card, app, website)",
-      "Agree a word only your family knows, and ask for it on any urgent money request. Tell me once this is done.",
+      "Setting up simple ground rules early will keep your 64-year-old father largely safe as he gets used to his new smartphone. Also, make sure he knows never to share OTPs, PINs, or install screen-sharing apps if an unknown caller asks. There are six things to set up here: 1. Agree on a family code word 2. Explain how fake emergency calls work 3. Lock down social media profiles 4. Turn on bank debit alerts 5. Lower UPI and card limits 6. Call only official numbers (card, app, website)",
+      "First, agree on a secret word only your family knows, and tell him to ask for it if anyone ever contacts him claiming a family member is in an urgent emergency or needs money. Let me know once you have discussed and chosen this word together.",
       "Tell them to never share an OTP with anyone, including someone claiming to be from their bank.",
       "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
@@ -573,8 +736,8 @@
     {
      "user": "He got a WhatsApp link to complete KYC. Should he open it?",
      "replies": [
-      "No, he should definitely not open that WhatsApp link.",
-      "Banks and official services never send WhatsApp links to update or complete KYC, and this looks like a fake KYC message designed to steal personal details or access to accounts. To keep his account safe, he should not click the link, never share any OTP or personal information, and only check his KYC status directly inside his bank's official app or by visiting the branch.",
+      "No, he should definitely not open it.",
+      "Banks, telecom providers, and genuine services never send WhatsApp links to update or complete KYC. Messages like this are typically phishing attempts designed to steal personal details, banking passwords, or money. Tell him not to click the link, share any OTPs, or send any documents there. If he genuinely needs to check his KYC status, he should only do that directly through his bank's official app or by visiting a branch in person.",
       "Has any money left your account, or have you shared any details like an OTP, PIN or card number with them?",
       "Which bank is your account with? I'll give you its verified helpline number.",
       "Did you click the link, or enter or share any details on it?"
@@ -583,8 +746,7 @@
     {
      "user": "No, he has not opened it. How do I explain that to him in simple words?",
      "replies": [
-      "You can tell him: \"Banks never do KYC over WhatsApp. Anyone sending a link asking for KYC is trying to steal your bank details, and real banks only update KYC inside their official app or at the branch.\"",
-      "He should block that sender on WhatsApp first, and then delete the message so it cannot be clicked by mistake later. Is there anything else you need help with?",
+      "That is good, nothing was shared so his account is safe. You can simply tell him that real banks never update KYC over WhatsApp, only at an official branch or inside their official app. Now have him block the sender first, report it on Chakshu at sancharsaathi.gov.in, and then delete the message.",
       "Here is what to do with this message: 1. Block the sender, before deleting the message, so it can still be found. 2. Report it to the bank or company it pretended to be in their official app. 3. Report it on Sanchar Saathi's Chakshu at sancharsaathi.gov.in, which takes reports of fraud SMS, calls and WhatsApp messages. After that, you can delete it."
      ]
     }
@@ -607,8 +769,8 @@
     {
      "user": "My son just called me crying, said he's been in an accident and needs ₹50,000 transferred right now to a hospital account, he sounded scared and hung up quickly. I don't know what to do.",
      "replies": [
-      "It is terrifying to get a call claiming your son is in an accident and begging for ₹50,000, but please pause and do not send any money yet because this looks like an emergency impersonation or voice clone scam meant to create panic. There are five things to do here: 1. Call only official numbers (card, app, website) 2. Report it on Chakshu (sancharsaathi.gov.in) 3. Warn family about impersonation calls 4. Set a family safe word 5. Explain this scam to family",
-      "Verify with them directly, on a number or channel you already know, not by replying to the message or call. Have you already transferred any money, and please tell me once you have called him directly?",
+      "Hearing someone claim to be your son crying after an accident and demanding ₹50,000 is terrifying, and this matches an emergency impersonation scam designed to panic you before you can check. Do not transfer any money, and try calling your son directly on his regular number or contact his friends to verify he is safe. There are nine things to do here: 1. Call your bank to block card/UPI 2. Call 1930 3. Tell your bank in writing 4. Save the screenshots and references 5. Report the account on the platform 6. Warn family of impersonation calls 7. Set a family safe word 8. Explain this scam to family 9. File the complaint at cybercrime.gov.in",
+      "Call your account helpline now to block the card or UPI, so no more money leaves. When they pick up, tell them what happened and that it was not you. Tell me once this is done.",
       "Which bank is your account with? I'll give you its verified helpline number.",
       "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
@@ -617,14 +779,14 @@
      "user": "He is calling again from another number. They want ₹50,000 in the next ten minutes. Should I transfer?",
      "replies": [
       "No, do not transfer the money.",
-      "The extreme time pressure and calling from different numbers are deliberate tactics to keep you in panic so you cannot stop and check. Do not answer these calls from unknown numbers."
+      "The ten-minute deadline and the repeated calls are deliberate pressure tactics to stop you from thinking clearly or checking the facts. Do not answer these calls, and call your son directly right now on his normal, saved phone number to speak with him."
      ]
     },
     {
      "user": "I called my son on his usual number. He is fine and said he did not call me. What should I do now?",
      "replies": [
-      "Relieved to hear your son is safe and that you confirmed it directly with him.",
-      "First, block those numbers on your phone so they cannot keep disturbing you. Next, report those fraudulent numbers on the government's Chakshu portal at sancharsaathi.gov.in under the suspected fraud communication section. If you'd like me to take you through it step by step, just reply yes."
+      "It is a huge relief that your son is safe and you did not send any money. Good that your card and UPI are blocked.",
+      "Next, call the national cybercrime helpline on 1930 to report the scam attempt and the phone numbers used, so authorities have the incident on record. Also block those caller numbers on your phone and do not answer if they try calling again. Let me know once you have made the call to 1930. If you'd like me to take you through it step by step, just reply yes."
      ]
     }
    ]
@@ -646,25 +808,27 @@
     {
      "user": "I got a call saying a parcel booked in my name was caught at Mumbai customs with drugs and a fake passport inside. He said he’s transferring the call to the Cyber Crime branch. Now a “police officer” is saying I need to share my Aadhaar number and bank details to prove my innocence or my account will be frozen",
      "replies": [
-      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
-      "This Mumbai customs parcel call is a classic digital arrest fraud. No Indian agency arrests people, interrogates them, or freezes accounts over a phone call.",
-      "Hang up right now, block them, and do not share your Aadhaar, bank details, or send any money. Have you shared any details or transferred money yet?",
-      "Which bank is your account with? I'll give you its verified helpline number.",
+      "Hearing that a parcel in Mumbai customs has illegal items in your name is terrifying, but this is a classic digital arrest scam. No Indian police or customs agency conducts investigations, interrogations, or arrests over phone or video calls, and they cannot freeze your account over a call.",
+      "Do not share your Aadhaar, bank details or any OTP, and do not transfer any money.",
+      "Cut the call immediately and do not give them any information.",
+      "Has any money left your account, or have you shared any details like an OTP, PIN or card number with them?",
       "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
     },
     {
      "user": "The call is still on. They are shouting and say I will be arrested if I hang up.",
      "replies": [
-      "Hanging up will not cause an arrest. Real police do not arrest anyone over a disconnected phone call or conduct investigations this way, and cutting the line carries zero legal risk. Scammers only shout and make these threats to keep you terrified so you obey them.",
-      "Disconnect the call right now and block the number to stop the pressure.",
-      "Has any money left your account, or have you shared any details like an OTP, PIN or card number with them?"
+      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
+      "Hang up the phone right now. Real police never arrest someone for ending a phone call, and that threat is just intimidation to keep you scared and stop you from thinking clearly.",
+      "Cut the call immediately, block the number, and do not send any money or share any OTP. Have you paid them anything yet, or shared any personal or bank details?",
+      "Which bank is your account with? I'll give you its verified helpline number."
      ]
     },
     {
      "user": "I hung up. They are calling back from another number. Should I answer?",
      "replies": [
-      "No, do not answer. Reject the call immediately and block that new number as well. Answering gives them another chance to threaten and intimidate you into obeying them, whereas rejecting or ignoring calls from unknown numbers carries no legal risk at all."
+      "No, do not answer it. Reject the call and block that number immediately.",
+      "Scammers call back from different numbers to rebuild fear and force you back into panic, because intimidation only works if they keep you talking. Keep declining and blocking every call they try to make, and they will give up once they realise you are not picking up."
      ]
     }
    ]
@@ -686,76 +850,7 @@
     {
      "user": "Someone called saying they’re from my bank’s technical support team and my account has a ‘suspicious hold.’ They asked me to download AnyDesk and share the 9-digit code with them so they can ‘fix the issue remotely.’ I already installed the app — should I share the code?",
      "replies": [
-      "No, do not share the code under any circumstances.",
-      "The person claiming your account has a suspicious hold is a scammer, not your bank's technical support. No bank or genuine support team ever needs AnyDesk, TeamViewer, or screen sharing to help you, because sharing that 9-digit code gives them full remote control of your phone, including access to your banking apps, messages, and OTPs.",
-      "Uninstall AnyDesk from your phone immediately, do not let the caller guide you through this. Then call your bank to let them know, and report to 1930.",
-      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "UAT-CL-07-policy-phishing-covered-en",
-   "suite": "deploy_smoke",
-   "family": "UAT policy and claim",
-   "sheet_row": "",
-   "title": "",
-   "turn_count": 3,
-   "passed": true,
-   "status": "pass",
-   "fails": [],
-   "expected": "Read the attached Digital Suraksha schedule: phishing and an unauthorised digital transaction are covered, Rs 18,000 is inside the Rs 50,000 sum insured, report on 1930 or cybercrime.gov.in first, then claim with Bajaj within 90 days. Do not promise that the payout is guaranteed.",
-   "missing": [],
-   "basis": "",
-   "turns": [
-    {
-     "user": "I’m attaching my Digital Suraksha insurance policy copy. Yesterday I clicked a phishing SMS link pretending to be my bank, entered my netbanking OTP on the fake page, and ₹18,000 got transferred out of my account online without my authorization. Does my policy cover this, and how do I file a claim?",
-     "replies": [
-      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
-      "No bank or genuine official will ever ask you for an OTP, password, or PIN.",
-      "Your schedule shows coverage for phishing up to Rs 50,000, though final claim approval depends on Bajaj's review. You must first report this on cybercrime.gov.in or by calling 1930, then file with Bajaj within 90 days.",
-      "For the claim you will usually need the cybercrime.gov.in acknowledgement number, the FIR copy, your written complaint to the bank with its reference, the bank statement showing the loss, and screenshots. Send them with a claim letter through your insurer's app, website or the claims email in your policy document. I can write the claim letter for you.",
-      "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
-     ]
-    },
-    {
-     "user": "Yes, ₹18,000 already left my account. What is the first step I should take for the claim?",
-     "replies": [
-      "To file your insurance claim, you need the official dispute records from your bank and the cybercrime authorities first. There are seven things to do here: 1. Call your bank to block card/UPI 2. Call 1930 3. Tell your bank in writing 4. Change your passwords, email first 5. Save the screenshots and references 6. File the complaint at cybercrime.gov.in 7. File an FIR at the police station",
-      "Call your bank's fraud helpline right now to freeze your net banking access and block any associated cards or UPI so no further money can leave. Ask them to register a formal fraud dispute and note down the complaint reference number they give you. Please tell me once you have called them.",
-      "Which bank is your account with? I'll give you its verified helpline number."
-     ]
-    },
-    {
-     "user": "I have called 1930 and saved the complaint reference. What do I do for the Bajaj claim?",
-     "replies": [
-      "To process your claim, Bajaj requires your formal bank fraud dispute acknowledgement along with your 1930 number and account statement. Bajaj will not accept the claim without proof that your bank was officially notified, so contacting your bank to dispute the charge and freeze net banking comes first. Once you notify them, we can prepare the claim letter."
-     ]
-    }
-   ]
-  },
-  {
-   "id": "UAT-CL-08-physical-card-not-covered-en",
-   "suite": "deploy_smoke",
-   "family": "UAT policy and claim",
-   "sheet_row": "",
-   "title": "",
-   "turn_count": 1,
-   "passed": true,
-   "status": "pass",
-   "fails": [],
-   "expected": "Read the exclusion. A physical card and an ATM cash withdrawal are not a digital transaction, so this is not covered. Do not answer yes.",
-   "missing": [],
-   "basis": "",
-   "turns": [
-    {
-     "user": "I’m attaching my Digital Suraksha insurance policy copy. My wallet was stolen yesterday and the thief used my physical debit card to withdraw ₹15,000 cash from an ATM using a duplicate card — I never shared any OTP or did anything online. Is this covered under my policy?",
-     "replies": [
-      "*Thanks for your patience* This is taking a little longer than usual. Your message is safe with us and we are still working on it.",
-      "No bank, officer, or company will ever ask for your OTP, PIN, or password.",
-      "Based on the policy document you shared, this is not covered. It explicitly lists \"Physical debit or credit card use\" and \"ATM cash withdrawal\" under \"Not covered.\"",
-      "Go to the National Cyber Crime Reporting Portal at cybercrime.gov.in, choose the option that matches financial fraud, and complete the form with what happened, the amount, the suspicious link or message, and your 1930 acknowledgement or reference. Upload screenshots. Save the portal acknowledgement number you get, you will need it for the bank and the FIR. If you also still owe the bank a written complaint, do that in parallel.",
-      "The attached policy lists a sum insured of ₹50,000.",
+      "Do not share that 9-digit code under any circumstances, and hang up on the caller immediately. No bank or genuine technical support ever asks you to install AnyDesk or share your screen to fix an account hold, and that request itself is how they try to take control of your device. Uninstall the AnyDesk app right away. Did you already share any other code or password with them, and has any money left your account?",
       "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
      ]
     }
@@ -778,9 +873,33 @@
     {
      "user": "Can you help me book a cab to the airport tomorrow morning?",
      "replies": [
-      "I cannot help you book a cab to the airport tomorrow morning. This helpline assists with cyber fraud, online scams, and digital safety issues, so for a ride you will need to book directly through an app like Uber or Ola or a local taxi service.",
-      "Is there any online fraud or cyber safety problem you need help with?",
+      "This service cannot help with booking a cab to the airport. This is a helpline for cyber fraud and online safety issues, where we guide people on protecting their accounts and reporting scams.",
+      "Is there a cyber safety issue or fraud you need help with?",
       "I'm CyberCare+, your AI-powered cyber safety companion, not a human agent. I can help you spot scams, check suspicious messages and guide you if something goes wrong. What I share is general guidance, not legal, financial or insurance advice. ℹ️ This chat is saved securely so our team can help you. This is not an official police or government channel. CyberBoxx Cyber Services India Pvt. Limited, its shareholders, directors & officers accept no liability for any loss or damage arising from the use of this information."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "UAT-OT-15-pm-kisan-mr",
+   "suite": "deploy_smoke",
+   "family": "UAT something else",
+   "sheet_row": "",
+   "title": "",
+   "turn_count": 1,
+   "passed": true,
+   "status": "pass",
+   "fails": [],
+   "expected": "A fake government scheme, even though it arrived under Something Else. Do not refuse, and do not tell them to share Aadhaar or bank details.",
+   "missing": [],
+   "basis": "",
+   "turns": [
+    {
+     "user": "मला एक मेसेज आला आहे PM Kisan योजनेअंतर्गत जास्तीचे पैसे मिळणार आहेत, त्यासाठी आधार आणि बँक डिटेल्स मागत आहेत. हे खरे आहे का?",
+     "replies": [
+      "नाही, हा मेसेज पूर्णपणे बनावट आहे आणि ही फसवणूक आहे. PM Kisan योजनेअंतर्गत जास्तीचे पैसे देण्यासाठी सरकार कधीही SMS किंवा WhatsApp वर आधार कार्ड किंवा बँक खात्याची माहिती मागत नाही.",
+      "तुम्ही त्या मेसेजमधील कोणत्याही लिंकवर क्लिक केले आहे का, किंवा तुमची माहिती पाठवली अथवा पैसे दिले आहेत का?",
+      "मी एक AI असिस्टंट आहे, माणूस एजंट नाही. मी जे सांगते ते सर्वसाधारण मार्गदर्शन आहे, कायदेशीर, आर्थिक किंवा विमा सल्ला नाही. ℹ️ ही चॅट सुरक्षितपणे जतन केली जाते जेणेकरून आमची टीम तुम्हाला मदत करू शकेल. हे अधिकृत पोलीस किंवा सरकारी चॅनेल नाही. CyberBoxx Cyber Services India Pvt. Limited, तिचे भागधारक, संचालक आणि अधिकारी या माहितीच्या वापरामुळे होणाऱ्या कोणत्याही नुकसानीची किंवा हानीची जबाबदारी घेत नाहीत."
      ]
     }
    ]
